@@ -20,3 +20,18 @@ protected function createComponentAnotherMasala() {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;return $this->MasalaFactory->cloned()->create()<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;->setGrid($this->anotherGrid);<br>
 }<br>
+### Custom action method<br>
+Simply add column.latte file to template folder of used presenter and define action block inside:<br>
+{define row-actions}<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<a href="{plink ':' . $presenter->getName() . ':' . $presenter->getAction(), id => $row['id'], $control . '-row' => $spice}">myAction</a><br>
+{/define}<br>
+### Redraw only given row<br>
+Put inside row-actions block:<br>
+{define row-actions}<br>
+<a href="javascript:;" onclick="handleRedraw({'offset':{$offset}})">update</a><br>
+{/define}<br>
+### Slider<br>
+Use third argument in IBuilder::where method to create min and max range filter (data or numeric):<br>
+$this->grid->where('column >', 10, 20);<br>
+### Annotations<br>
+Annotation in select statemnt of colum comments are very powerfull and effective functionality which can change Masala datagrid without touching your code just by configuring through. See for more.
