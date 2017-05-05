@@ -28,3 +28,6 @@ protected function <strong>createComponentMasalaForm</strong>() {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;return $this->masalaFormFactory->create()<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;->setRow($this->row);<br>
 }<br>
+<h3>Template</h3>
+{control masala}
+{control masalaForm}
