@@ -14,10 +14,11 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br>
 &nbsp;&nbsp;&nbsp;&nbsp;}<br>
 }<br>
-&nbsp;&nbsp;&nbsp;&nbsp;**And to require section:**<br>
+**And to require section:**<br>
 "require": {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;"landrisek/Masala": "0.9",<br>
 &nbsp;&nbsp;&nbsp;&nbsp;}<br>
+dd
 3)
 
 3) test
