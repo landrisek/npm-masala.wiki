@@ -29,6 +29,6 @@ protected function **createComponentMasalaForm**() {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;->setRow($this->row);<br>
 }<br>
 **Template**
-Native template system for Masala is <a href="https://github.com/nette/latte" target="_blank">latte</a><br>
+Native template system for Masala is [latte](https://github.com/nette/latte)<br>
 {control masala}<br>
 {control masalaForm}<br>
