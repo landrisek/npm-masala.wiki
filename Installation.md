@@ -21,9 +21,6 @@
 
 Creating repositories section can be little annoying but it is neccessary to make clear that Masala is still evolving. In future it will be replaced by simple "landrisek/Masala" require statement. <br>
 
-3)
-
-3) test
 3) Run composer require landrisek/Masala:0.9<br>
 4) Copy files from Masala/assets to your assets folder and add to masala configuration section name of folder under key **bower** (see [wiki configuration page](https://github.com/landrisek/Masala/wiki/Configuration))<br>
 5) Register extension in configuration file (see [wiki configuration page](https://github.com/landrisek/Masala/wiki/Configuration))<br>
