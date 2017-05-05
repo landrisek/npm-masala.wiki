@@ -7,4 +7,4 @@ Build and rebuild is possible on row base.<br>
 Enable easy on/off **help support** for users<br>
 Enable **personalization on/off columns** depending on users settings<br>
 Logging of user activity and data usage for query optimalization / caching<br>
-Author is currently working on Materialized views and migration data for more fluent SQL processing.<br>
+Author is currently working on materialized views and migration data for more fluent SQL processing and [offline usage](https://github.com/landrisek/Masala/wiki/Offline-usage).<br>
