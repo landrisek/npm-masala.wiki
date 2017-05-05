@@ -4,7 +4,7 @@ First inject IBuilder and IRowBuilder.<br>
 &nbsp;&nbsp;&nbsp;&nbsp;public $grid;<br>
 /** @var \Masala\IRowBuilder */<br>
 &nbsp;&nbsp;&nbsp;&nbsp;public $row;<br>
-There are kinds of <strong>value objects holding your SQL or noSQL</strong> queries before fetching. Injection of grid and edit row components is following:<br>
+There are kinds of **value objects holding your SQL or noSQL** queries before fetching. Injection of grid and edit row components is following:<br>
 /** @var \Masala\IMasalaFactory @inject */<br>
 &nbsp;&nbsp;&nbsp;&nbsp;public $masalaFactory;<br>
 /** @var \Masala\IMasalaFormFactory @inject */<br>
@@ -19,7 +19,7 @@ As third parameter you can include **callback which if return false, then given 
 &nbsp;&nbsp;&nbsp;&nbsp;->where('column', $value, function($value) { return !empty($value); })<br>
 **Native queries** are supported by method leftJoin / innerJoin / join which when used, it is obvious **NetteDatabase** with foreign key cannot be used:<br>
 &nbsp;&nbsp;&nbsp;&nbsp;->leftJoin('table ON table.column = table2.column2')<br>
-<h3>Create components</h3>
+### Create components
 protected function **createComponentMasala()** {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;return $this->MasalaFactory->create()<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;->setGrid($this->grid);<br>
