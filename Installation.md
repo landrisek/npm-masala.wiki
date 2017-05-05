@@ -14,11 +14,12 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br>
 &nbsp;&nbsp;&nbsp;&nbsp;}<br>
 }<br>
-3)
 &nbsp;&nbsp;&nbsp;&nbsp;**And to require section:**<br>
 "require": {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;"landrisek/Masala": "0.9",<br>
 &nbsp;&nbsp;&nbsp;&nbsp;}<br>
+3)
+
 3) test
 Creating repositories section can be little annoying but it is neccessary to make clear that Masala is still evolving. In future it will be replaced by simple "landrisek/Masala" require statement. <br>
 3) Run composer require landrisek/Masala:0.9<br>
