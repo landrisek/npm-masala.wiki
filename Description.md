@@ -6,4 +6,5 @@ Build and rebuild is possible on row base.<br>
 **Automatic tests** whenever it is used (injected) are included<br>
 Enable easy on/off **help support** for users<br>
 Enable **personalization on/off columns** depending on users settings<br>
+Logging of user activity and data usage for query optimalization / caching<br>
 Author is currently working on Materialized views and migration data for more fluent SQL processing.<br>
