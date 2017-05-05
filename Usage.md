@@ -12,8 +12,8 @@ There are kinds of value objects holding your sql or noSQL queries before fetchi
 <h3>Presenter action method</h3>
 Define your builder (value objects) source tables, selection of columns and where clauses in presenter action method by similar way as in NetteDatabes<br>
 public actionDefault($value) {<br>
-&nbsp;&nbsp;&nbsp;&nbsp$this->grid->table($table)<br>
+&nbsp;&nbsp;&nbsp;&nbsp$this->grid->table('table')<br>
 &nbsp;&nbsp;&nbsp;&nbsp->where('column', $value);<br>
 }<br>
-As third parameter you can include callback which if return false, then given where clause will be omited.<br>
+As third parameter you can include **callback which if return false, then given where clause will be omited**.<br>
 &nbsp;&nbsp;&nbsp;&nbsp->where('column', $value, function($value) { return !empty($value); })<br>
