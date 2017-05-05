@@ -1,6 +1,6 @@
 All configuration has its default values so you **do not need to register any**. If needed, there is list of available configuration through parameters section in config.neon or config.local.neon<br>
-parameters:<br>
-&nbsp;&nbsp;&nbsp;&nbsp;masala:<br>
+**parameters:**<br>
+&nbsp;&nbsp;&nbsp;&nbsp;**masala:**<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**bower:** path from root dir / base path to folder of your bower component<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**exportSpeed:** number of rows to export in one ajax request, default is 20<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**feeds:** table for define your csv import and export, see folder install in Masala root folder<br>
@@ -12,3 +12,13 @@ parameters:<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**user:** key in class Nette\Security\Identity for user personalization settings, e.g. hidding / showing columns, default is settings<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**upload:** integer value for number of files to upload in EditForm, default is 10<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**views:** prefix for tables used for SQL view materialization<br>
+
+You can also add any Nette\Application\UI\Form method in EditForm by masala config section for any table and column. For exmaple, let´s define
+ default values for selectbox:<br>
+**parameters:**<br>
+&nbsp;&nbsp;&nbsp;&nbsp;**masala:**<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;table.column:
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;getDefaults:
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;service: 'parent->getPresenter()->injectedModel'
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;method: 'modelMethod'
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;parameters: null
