@@ -1,15 +1,15 @@
 <h3>Injection</h3>
 First inject IBuilder and IRowBuilder.<br>
-/** @var \Masala\IBuilder */</br>
-&nbsp;&nbsp;&nbsp;&nbsp;public $grid;</br>
-/** @var \Masala\IRowBuilder */</br>
-&nbsp;&nbsp;&nbsp;&nbsp;public $row;</br>
+/** @var \Masala\IBuilder */<br>
+&nbsp;&nbsp;&nbsp;&nbsp;public $grid;<br>
+/** @var \Masala\IRowBuilder */<br>
+&nbsp;&nbsp;&nbsp;&nbsp;public $row;<br>
 There are kinds of value objects holding your sql or noSQL queries before fetching. Injection of grid and edit row components is following:<br>
 /** @var \Masala\IMasalaFactory @inject */<br>
 &nbsp;&nbsp;&nbsp;&nbsp;public $masalaFactory;<br>
 /** @var \Masala\IMasalaFormFactory @inject */<br>
 &nbsp;&nbsp;&nbsp;&nbsp;public $masalaFormFactory;<br>
-**Presenter action method**
+<h3>Presenter action method</h3>
 Define your builder (value objects) source tables, selection of columns and where clauses in presenter action method by similar way as in NetteDatabes<br>
 public actionDefault($value) {<br>
 &nbsp;&nbsp;&nbsp;&nbsp$this->grid->table('table')<br>
