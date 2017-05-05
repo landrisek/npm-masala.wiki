@@ -1,4 +1,4 @@
-1) Injection
+<h3>Injection</h3>
 First inject IBuilder and IRowBuilder.<br>
 /** @var \Masala\IBuilder */</br>
 &nbsp;&nbsp;&nbsp;&nbsp;public $grid;</br>
@@ -9,7 +9,11 @@ There are kinds of value objects holding your sql or noSQL queries before fetchi
 &nbsp;&nbsp;&nbsp;&nbsp;public $masalaFactory;<br>
 /** @var \Masala\IMasalaFormFactory @inject */<br>
 &nbsp;&nbsp;&nbsp;&nbsp;public $masalaFormFactory;<br>
-<h3>Step3: call query methods in action method:</h3>
-<p>public actionDefault() { </p>
-<p>&nbsp;&nbsp;&nbsp;&nbsp$this->grid->table($table)</p>
-<p>}</p>
+<h3>Presenter action method</h3>
+Define your builder (value objects) source tables, selection of columns and where clauses in presenter action method by similar way as in NetteDatabes<br>
+public actionDefault($value) {<br>
+&nbsp;&nbsp;&nbsp;&nbsp$this->grid->table($table)<br>
+&nbsp;&nbsp;&nbsp;&nbsp->where('column', $value);<br>
+}<br>
+As third parameter you can include callback which if return false, then given where clause will be omited.<br>
+&nbsp;&nbsp;&nbsp;&nbsp->where('column', $value, function($value) { return !empty($value); })<br>
