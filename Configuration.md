@@ -1,8 +1,7 @@
-### Register parameters and components in config.neon or config.local.neon:
-All configuration has its default values so you do not need to register any. If needed, there is list of available configuration through parameters section
-parameters:
-        masala:
-        bower: path from root dir / base path to folder of your bower component,
+All configuration has its default values so you **do not need to register any**. If needed, there is list of available configuration through parameters section in config.neon or config.local.neon<br>
+parameters:<br>
+        masala:<br>
+        bower: path from root dir / base path to folder of your bower component<br>
         encrypt' => advanced Encryption Standard for nodeJS, default aes192,
         exportSpeed' => 20,
         feeds => 'feeds',
