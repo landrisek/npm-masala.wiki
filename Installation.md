@@ -1,6 +1,5 @@
 1) Install [composer](https://getcomposer.org/download/) if you don't have it yet<br>
 2) **Add to your composer.json repositories section**<br>
-3)
 "repositories": {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;"landrisek/Masala": {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"type": "package",<br>
@@ -15,7 +14,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br>
 &nbsp;&nbsp;&nbsp;&nbsp;}<br>
 }<br>
-
+3)
 &nbsp;&nbsp;&nbsp;&nbsp;**And to require section:**<br>
 "require": {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;"landrisek/Masala": "0.9",<br>
