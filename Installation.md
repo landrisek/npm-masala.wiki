@@ -1,6 +1,6 @@
-Install [composer](https://getcomposer.org/download/) if you don't have it yet<br>
-Run composer require landrisek/masala:0.9<br>
-Copy files from Masala/assets to your assets folder and add to masala configuration section name of folder under key **bower** (see [wiki configuration page](https://github.com/landrisek/Masala/wiki/Configuration))
+1) Install [composer](https://getcomposer.org/download/) if you don't have it yet<br>
+2) Run composer require landrisek/masala:0.9<br>
+3) Copy files from Masala/assets to your assets folder and add to masala configuration section name of folder under key **bower** (see [wiki configuration page](https://github.com/landrisek/Masala/wiki/Configuration))
 **Add to your composer.json repositories section**<br>
 
 "repositories": {<br>
