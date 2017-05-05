@@ -16,6 +16,6 @@ public actionDefault($value) {<br>
 &nbsp;&nbsp;&nbsp;&nbsp->where('column', $value);<br>
 }<br>
 As third parameter you can include <strong>callback which if return false, then given where clause will be omited</strong>.<br>
-&nbsp;&nbsp;&nbsp;&nbsp->where('column', $value, function($value) { return !empty($value); })<br>
+&nbsp;&nbsp;&nbsp;&nbsp;->where('column', $value, function($value) { return !empty($value); })<br>
 Native queries are supported by method leftJoin / innerJoin / join which when used, it is obvious NetteDatabase with foreign key cannot be used:<br>
 ->leftJoin('table ON table.column = table2.column2')<br>
