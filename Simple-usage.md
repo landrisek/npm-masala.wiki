@@ -24,3 +24,7 @@ protected function <strong>createComponentMasala()</strong> {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;return $this->MasalaFactory->create()<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;->setGrid($this->grid);<br>
 }<br>
+protected function <strong>createComponentMasalaForm</strong>() {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;return $this->masalaFormFactory->create()<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;->setRow($this->row);<br>
+}<br>
