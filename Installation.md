@@ -24,4 +24,4 @@ Creating repositories section can be little annoying but it is neccessary to mak
 3) Run composer require landrisek/Masala:0.9<br>
 4) Copy files from Masala/assets to your assets folder and add to masala configuration section name of folder under key **bower** (see [wiki configuration page](https://github.com/landrisek/Masala/wiki/Configuration))<br>
 5) Register extension in configuration file (see [wiki configuration page](https://github.com/landrisek/Masala/wiki/Configuration))<br>
-6) Run Masala/install/install.sql query. If modyfing name of tables, use configuration section (see [wiki configuration page](https://github.com/landrisek/Masala/wiki/Configuration))
+6) Run Masala/install/install.sql query. If modyfing name of tables, use configuration section (see [wiki configuration page](https://github.com/landrisek/Masala/wiki/Configuration)) Check your collation and charset, default is UTF8_czech_ci
