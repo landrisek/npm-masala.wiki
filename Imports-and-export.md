@@ -17,5 +17,5 @@ Define your **own ImportService implementing Masala\ImportService** and pass it 
 &nbsp;&nbsp;&nbsp;&nbsp;public $importService;<br>
 public **actionDefault**($value) {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;$this->grid->table('table')<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;->export($importService);<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;->import($importService);<br>
 }<br>
