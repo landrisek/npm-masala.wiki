@@ -1,4 +1,10 @@
-Add to your composer.json repositories section<br>
+Install [composer](https://getcomposer.org/download/) if you don't have it yet<br>
+run composer require landrisek/masala:0.9<br>
+Copy files from Masala/assets to your assets folder and add to masala configuration section name of folder under key **bower** (see configuration page)
+Register extension in configuration file (see configuration page)
+Run Masala/install/install.sql query. If modyfing name of tables, use configuration section (see configuration page) 
+
+**Add to your composer.json repositories section**<br>
 
 "repositories": {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;"landrisek/Masala": {<br>
@@ -15,9 +21,10 @@ Add to your composer.json repositories section<br>
 &nbsp;&nbsp;&nbsp;&nbsp;}<br>
 }<br>
 
-And to require section:<br>
+**And to require section:**<br>
 &nbsp;&nbsp;&nbsp;&nbsp;"require": {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"landrisek/Masala": "0.9",<br>
 &nbsp;&nbsp;&nbsp;&nbsp;}<br>
 
 Creating repositories section can be little annoying but it is neccessary to make clear that datagrid is still evolving. In future ut will be replaced by simple "landrisek/Masala" require statement. 
+Then run composer
