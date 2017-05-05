@@ -10,10 +10,10 @@ There are kinds of <strong>value objects holding your SQL or noSQL</strong> quer
 /** @var \Masala\IMasalaFormFactory @inject */<br>
 &nbsp;&nbsp;&nbsp;&nbsp;public $masalaFormFactory;<br>
 <h3>Presenter action method</h3>
-Define your <strong>builder</strong> (value objects) source tables, selection of columns and where clauses in presenter action method by similar way as in Nette Database<br>
-public actionDefault($value) {<br>
-&nbsp;&nbsp;&nbsp;&nbsp$this->grid->table('table')<br>
-&nbsp;&nbsp;&nbsp;&nbsp->where('column', $value);<br>
+Define your <strong>builder</strong> (value objects) source tables, selection of columns and where clauses in presenter action method by similar way as in Nette Database:<br>
+<strong>public actionDefault($value)</strong> {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;$this->grid->table('table')<br>
+&nbsp;&nbsp;&nbsp;&nbsp;->where('column', $value);<br>
 }<br>
 As third parameter you can include <strong>callback which if return false, then given where clause will be omited</strong>.<br>
 &nbsp;&nbsp;&nbsp;&nbsp;->where('column', $value, function($value) { return !empty($value); })<br>
