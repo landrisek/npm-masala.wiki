@@ -12,7 +12,7 @@ public **actionDefault**($value) {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;->export(true);<br>
 }<br>
 ### Import<br>
-Define your **own ImportService implementing Masala\ImportService** and pass it as parameter to export method:<br>
+Define your **own ImportService implementing Masala\IImportService** and pass it as parameter to export method:<br>
 /** @var MyImportService @inject */<br>
 &nbsp;&nbsp;&nbsp;&nbsp;public $importService;<br>
 public **actionDefault**($value) {<br>
