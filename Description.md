@@ -1,4 +1,3 @@
-# **Description**
 Masala is true javascript datagrid fetching data from SQL and NoSQL databases.<br>
 Vendor dependencies: nette framework, MultipleFileupload<br>
 Bower dependencies: bootstrap framework, jquery, jQueryRangeSlider, CKEDitor <br>
