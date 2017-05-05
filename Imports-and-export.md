@@ -7,3 +7,15 @@ public **actionDefault**($value) {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;->export($exportService);<br>
 }<br>
 or pass boolean to use default Masala\ExportService:<br>
+public **actionDefault**($value) {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;$this->grid->table('table')<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;->export(true);<br>
+}<br>
+### Import<br>
+Define your **own ImportService implementing Masala\ImportService** and pass it as parameter to export method:<br>
+/** @var MyImportService @inject */<br>
+&nbsp;&nbsp;&nbsp;&nbsp;public $importService;<br>
+public **actionDefault**($value) {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;$this->grid->table('table')<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;->export($importService);<br>
+}<br>
