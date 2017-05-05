@@ -1,8 +1,5 @@
 1) Install [composer](https://getcomposer.org/download/) if you don't have it yet<br>
-2) Run composer require landrisek/masala:0.9<br>
-3) Copy files from Masala/assets to your assets folder and add to masala configuration section name of folder under key **bower** (see [wiki configuration page](https://github.com/landrisek/Masala/wiki/Configuration))
-**Add to your composer.json repositories section**<br>
-
+2) **Add to your composer.json repositories section**<br>
 "repositories": {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;"landrisek/Masala": {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"type": "package",<br>
@@ -24,5 +21,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;}<br>
 
 Creating repositories section can be little annoying but it is neccessary to make clear that Masala is still evolving. In future it will be replaced by simple "landrisek/Masala" require statement. <br>
-Register extension in configuration file (see [wiki configuration page](https://github.com/landrisek/Masala/wiki/Configuration))
-Run Masala/install/install.sql query. If modyfing name of tables, use configuration section (see [wiki configuration page](https://github.com/landrisek/Masala/wiki/Configuration))
+3) Run composer require landrisek/masala:0.9<br>
+4) Copy files from Masala/assets to your assets folder and add to masala configuration section name of folder under key **bower** (see [wiki configuration page](https://github.com/landrisek/Masala/wiki/Configuration))<br>
+5) Register extension in configuration file (see [wiki configuration page](https://github.com/landrisek/Masala/wiki/Configuration))
+6) Run Masala/install/install.sql query. If modyfing name of tables, use configuration section (see [wiki configuration page](https://github.com/landrisek/Masala/wiki/Configuration))
