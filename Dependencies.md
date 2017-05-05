@@ -1,5 +1,5 @@
 ### Vendor dependencies: 
-nette framework, MultipleFileupload<br>
+nette framework, latte, MultipleFileupload<br>
 ### Bower dependencies: 
 bootstrap framework, jquery, jQueryRangeSlider, CKEDitor <br>
 ### Node dependencies: 
