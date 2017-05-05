@@ -9,7 +9,7 @@ There are kinds of value objects holding your sql or noSQL queries before fetchi
 &nbsp;&nbsp;&nbsp;&nbsp;public $masalaFactory;<br>
 /** @var \Masala\IMasalaFormFactory @inject */<br>
 &nbsp;&nbsp;&nbsp;&nbsp;public $masalaFormFactory;<br>
-<h3>Presenter action method</h3>
+**Presenter action method**
 Define your builder (value objects) source tables, selection of columns and where clauses in presenter action method by similar way as in NetteDatabes<br>
 public actionDefault($value) {<br>
 &nbsp;&nbsp;&nbsp;&nbsp$this->grid->table('table')<br>
