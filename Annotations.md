@@ -12,7 +12,7 @@ $this->grid->table('table')<br>
 @date' => 'add datetimepicker in EditForm or FilterForm<br>
 @enum' => 'create select filter from enum values<br>
 @fetch' => 'set first available default value in filter<br>
-@filter' => 'use selecbox as filter<br>
+@filter' => 'use selectbox as filter<br>
 @image' => 'render as image tag with column content in src attribute<br>
 @hidden' => 'does not render nor select column from table<br>
 @multi' => 'create multiselect from column in SmartForm<br>
