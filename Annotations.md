@@ -15,7 +15,7 @@ $this->grid->table('table')<br>
 @filter' => 'use selectbox as filter<br>
 @image' => 'render as image tag with column content in src attribute<br>
 @hidden' => 'does not render nor select column from table<br>
-@multi' => 'create multiselect from column in SmartForm<br>
+@multi' => 'create multiselect from table column<br>
 @multiupload' => '->addMultipleUpload<br>
 @onchange' => '->setAttribute("onchange", "submit()"<br>
 @select' => 'create select box in grid<br>
