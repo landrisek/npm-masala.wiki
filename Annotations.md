@@ -7,18 +7,18 @@ $this->grid->table('table')<br>
 ### Available annotations in both Masala Grid and EditForm<br>
 @Api:Demo (not show column in all actions of ApiModule\DemoPresenter)<br>
 @Api:Demo:default (not show column in default action of ApiModule\DemoPresenter)<br>
-@date (add datetimepicker in EditForm or FilterForm)<br>
 @addMultiSelect (create multiselect from table column)<br>
 
 ### Available annotations in Masala FilterForm only<br>
-@addSelect (use selectbox as filter)<br>
-@addCheckbox (use checkbox as filter)<br>
+@addDate (add datetimepicker as filter)<br>
+@addCheckbox (add checkbox as filter)<br>
+@addSelect (add selectbox as filter)<br>
 @fetch (set first available default value in FilterForm)<br>
-@hidden (does not render nor select column from table)<br>
 @unfilter (does not render filter for given column)<br>
 
 ### Available annotations in Masala Grid only<br>
 @image (render as image tag with column content in src attribute)<br>
+@hidden (does not render nor select column from table)<br>
 @join:table.column (join table same name as presenter action and column demo on annoted column)<br>
 @select (create select box in grid row)<br>
 @select:child_row (create select box in grid and reset child row onchange)<br>
