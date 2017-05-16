@@ -15,7 +15,7 @@ $this->grid->table('table')<br>
 @filter (use selectbox as filter)<br>
 @image (render as image tag with column content in src attribute)<br>
 @hidden (does not render nor select column from table)<br>
-column1,column2@merge merge columns separated by comma to one column)<br>
+@add (add filter of column regarding if it is rendered)<br>
 @multi (create multiselect from table column)<br>
 @multiupload (->addMultipleUpload)<br>
 @onchange (->setAttribute("onchange", "submit()")<br>
