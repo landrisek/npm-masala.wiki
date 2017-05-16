@@ -15,7 +15,7 @@ $this->grid->table('table')<br>
 @filter (use selectbox as filter)<br>
 @image (render as image tag with column content in src attribute)<br>
 @hidden (does not render nor select column from table)<br>
-@add (add filter of column regarding if it is rendered)<br>
+@add (add filter of column regarding if column itself is rendered)<br>
 @multi (create multiselect from table column)<br>
 @multiupload (->addMultipleUpload)<br>
 @onchange (->setAttribute("onchange", "submit()")<br>
