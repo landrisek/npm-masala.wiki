@@ -21,10 +21,12 @@ protected function createComponentAnotherMasala() {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;->setGrid($this->anotherGrid);<br>
 }<br>
 ### Custom action method<br>
-Simply add column.latte file to template folder of used presenter and define action block inside:<br>
+Simply add actions.json file in valid json format to template folder of used presenter<br>
 {define row-actions}<br>
-&nbsp;&nbsp;&nbsp;&nbsp;<a href="{plink ':' . $presenter->getName() . ':' . $presenter->getAction(), id => $row['id'], $control . '-row' => $spice}">myAction</a><br>
-{/define}<br>
+&nbsp;&nbsp;&nbsp;&nbsp;{"0":{"action":"variants", "parameters":{"feed":"feed"}, "label":"images of variants", "class":"fa-hover fa fa-file-image-o"},
+"1":{"action":"products", "parameters":{"feed":"feed"}, "label":"texts of products", "class":"fa-hover fa fa-file-text-o"},
+"2":{"action":"listing", "parameters":{"feed":"feed"}, "label":"to list", "class":"fa-hover fa fa-list"}}<br>
+User bootstrap class for icon display and class "hide" for not display any action.<br>
 ### Redraw only given row<br>
 Put inside row-actions block:<br>
 {define row-actions}<br>
