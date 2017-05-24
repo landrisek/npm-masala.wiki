@@ -21,10 +21,9 @@ protected function createComponentAnotherMasala() {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;->setGrid($this->anotherGrid);<br>
 }<br>
 ### Custom action method<br>
-Simply add actions.json file in valid json format to template folder of used presenter<br>
-{define row-actions}<br>
+Simply add actions.json file in valid json format to template folder of used presenter:<br>
 &nbsp;&nbsp;&nbsp;&nbsp;{"0":{"action":"variants", "parameters":{"feed":"feed"}, "label":"images of variants", "class":"fa-hover fa fa-file-image-o"},
-"1":{"action":"products", "parameters":{"feed":"feed"}, "label":"texts of products", "class":"fa-hover fa fa-file-text-o"},
+"1":{"action":"products", "parameters":{"feed":"feed"}, "label":"texts of products", "class":"fa-hover fa fa-file-text-o"},<br>
 "2":{"action":"listing", "parameters":{"feed":"feed"}, "label":"to list", "class":"fa-hover fa fa-list"}}<br>
 User bootstrap class for icon display and class "hide" for not display any action.<br>
 ### Redraw only given row<br>
