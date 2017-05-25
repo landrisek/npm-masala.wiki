@@ -21,16 +21,11 @@ protected function createComponentAnotherMasala() {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;->setGrid($this->anotherGrid);<br>
 }<br>
 ### Custom action method<br>
-Simply add actions.json file in valid json format to template folder of used presenter:<br>
-&nbsp;&nbsp;&nbsp;&nbsp;{"0":{"action":"variants", "parameters":{"feed":"feed"}, "label":"images of variants", "class":"fa-hover fa fa-file-image-o"},
-"1":{"action":"products", "parameters":{"feed":"feed"}, "label":"texts of products", "class":"fa-hover fa fa-file-text-o"},<br>
-"2":{"action":"listing", "parameters":{"feed":"feed"}, "label":"to list", "class":"fa-hover fa fa-list"}}<br>
-User bootstrap class for icon display and class "hide" for not display any action.<br>
-### Redraw only given row<br>
-Put inside row-actions block:<br>
-{define row-actions}<br>
-<a href="javascript:;" onclick="handleRedraw({'offset':{$offset}})">update</a><br>
-{/define}<br>
+Simply add actions.json file in valid json format to template folder of used presenter and used key of json as **optional** paramaters:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;{"0":{"presenter":"App:Default","action":"default", "parameters":{"keyInUrl":"keyInRow"}, "label":"myCustomLabel", "class":"fa-hover fa fa-edit"},<br>
+&nbsp;&nbsp;&nbsp;&nbsp;"1":{"action":"default", "label":"myCustomLabel", "class":"fa-hover fa fa-file-text-o"},<br>
+&nbsp;&nbsp;&nbsp;&nbsp;"2":{"class":"hide"}}<br>
+Use [bootstrap default icons](http://fontawesome.io/icons/) for icon display and class "hide" for not display any action.<br>
 ### Slider<br>
 Use third argument in IBuilder::where method to create min and max range filter (data or numeric):<br>
 $this->grid->where('column >', 10, 20);<br>
