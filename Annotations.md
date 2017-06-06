@@ -13,6 +13,7 @@ $this->grid->table('table')<br>
 @addDate (add datetimepicker as filter)<br>
 @addCheckbox (add checkbox as filter)<br>
 @addSelect (add selectbox as filter)<br>
+@addText (add text input as filter)<br>
 @fetch (set first available default value in FilterForm)<br>
 @unfilter (does not render filter for given column)<br>
 
