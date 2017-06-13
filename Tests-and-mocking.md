@@ -1,6 +1,6 @@
 ### MockService
-In Masala\EditForm will call through Masala\MockService all services methods defined in config:
-To test, all calls on tables and columns defined in [config parameters section](https://github.com/landrisek/Masala/wiki/Configuration) must have been defined in parameters section of mockService.<br>
+As stated [config parameters section](https://github.com/landrisek/Masala/wiki/Configuration) Masala\EditForm will call through Masala\MockService all services methods defined in config. Masala\EditFormTest will test all this call automatically.
+To test, all calls on tables and columns defined in  must have been defined in parameters section of mockService.<br>
 **E.g. for:**<br>
 parameters:<br>
 &nbsp;&nbsp;&nbsp;&nbsp;masala:<br>
