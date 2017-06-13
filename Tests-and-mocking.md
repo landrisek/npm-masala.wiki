@@ -1,2 +1,8 @@
 ### MockService
 As stated [config parameters section](https://github.com/landrisek/Masala/wiki/Configuration) Masala\EditForm will call through Masala\MockService all services methods defined in config. Masala\EditFormTest will test all this calls automatically.<br>
+If you want to test imported csv, you need to copy them to folder /test/components like this [example](https://github.com/landrisek/Masala/blob/master/tests/components/customers-subscribers-import.csv) with webalize namespace and action of controller (presenter).<br>
+In parameter config section then you define:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;mockService:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;import:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Namespace\MyPresenter:%appDir%/MyModule/templates/PresenterName/action.latte<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Namespace\OtherPresenter:otherAbsolutePath<br>
