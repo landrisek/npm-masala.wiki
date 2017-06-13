@@ -1,5 +1,5 @@
 ### MockService
-Masala\MockService is able to iterate through all actions where is used and test if queries are valid.
+In Masala\EditForm will call through Masala\MockService all services methods defined in config:
 To test, all calls on tables and columns defined in [config parameters section](https://github.com/landrisek/Masala/wiki/Configuration) must have been defined in parameters section of mockService.<br>
 **E.g. for:**<br>
 parameters:<br>
