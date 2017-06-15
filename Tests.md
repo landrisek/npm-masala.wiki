@@ -18,4 +18,4 @@ If there is missing test parameter, test can fails trying to provide proper [pre
 For testing user setting and correct updates to DB add to your config:
 **parameters:**<br>
 &nbsp;&nbsp;&nbsp;&nbsp;**mockService:**<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;testUser:<br>[primaryColumn:Value]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;testUser:[primaryColumn:Value]<br>
