@@ -9,7 +9,7 @@ All configuration has its default values so you **do not need to register any**.
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**pagination:** integer value for pagination, default is 20<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**root:** root folder, default is /app <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**spice:** table for log data usage, default is spice<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**user:** key in class Nette\Security\Identity for user personalization settings, e.g. hidding / showing columns, default is settings<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**settings:** key in class Nette\Security\Identity for user personalization settings, e.g. hidding / showing columns, default is settings<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**upload:** integer value for number of files to upload in EditForm, default is 10<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**views:** prefix for tables used for SQL view materialization<br>
 
