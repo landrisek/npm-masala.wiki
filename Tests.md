@@ -14,11 +14,8 @@ For adding tests $_GET parameters used in mocked presenter url used key testPara
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;name: testName<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;id: 4<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;date: '2017-4-12'<br>
-If there is missing test parameter, test can fails trying to provide proper [presenter life cycle](https://doc.nette.org/en/2.4/presenters#toc-processing-presenter-action). Date has to be always set in quotes as under nette framework it can be  unintended convert to [DateTime object](https://api.nette.org/2.4/DateTime.html)
+If there is missing test parameter, test can fails trying to provide proper [presenter life cycle](https://doc.nette.org/en/2.4/presenters#toc-processing-presenter-action). Date has to be always set in quotes as under nette framework it can be  unintended convert to [DateTime object](https://api.nette.org/2.4/DateTime.html)<br>
 For testing user setting and correct updates to DB add to your config:
 **parameters:**<br>
 &nbsp;&nbsp;&nbsp;&nbsp;**mockService:**<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;testsParameters:<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;name: testName<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;id: 4<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;date: '2017-4-12'<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;testUser:<br>[primaryColumn:Value]<br>
