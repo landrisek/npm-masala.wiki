@@ -3,3 +3,4 @@ As Masala\ReactForm need to concat keys with numerics values with underscore (e.
 &nbsp;&nbsp;&nbsp;&nbsp;**mockService**<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;testUser: ['primaryColumn':26]<br>
 This test keep this magic under control.
+RowBuilder also overload all fetched columns as public properties, so it can be uses as ActiveRow. E.g., call $this->row->id would return id value of given row. To detect conflict of this public overloaded properties and private overload properties, there is InvalidStateException called also by automatic tests if conflict occured. All private properties of IRowBuilder begin on row to avoid conflict. However it means you should not have columns in your tables with same name as any private IRowbuilder stated   [here](https://github.com/landrisek/Masala/blob/master/services/RowBuilder.php)
