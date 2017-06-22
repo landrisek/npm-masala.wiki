@@ -10,7 +10,7 @@ JSON with key 0 shows how to define action for any controller, key 1 for current
 **In your controller (presenter) handler defined:**<br>
 &nbsp;&nbsp;&nbsp;&nbsp;public function handleUntrack() {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$data = $this->request->getPost()<br>;
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;...process your data logic...<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ...process your data logic...<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$this->payload->remove = true;<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$this->sendPayload()<br>
 &nbsp;&nbsp;&nbsp;&nbsp;}<br>
