@@ -1,7 +1,7 @@
 All configuration has its default values so you **do not need to register any**. If needed, there is list of available configuration through parameters section in config.neon or config.local.neon<br>
 **parameters:**<br>
 &nbsp;&nbsp;&nbsp;&nbsp;**masala:**<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**bower:** path from root dir / base path to folder of your bower component<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**npm:** path from root dir to folder of your javascript depondency manager folder (bower, node_modules, etc.)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**exportSpeed:** number of rows to export in one ajax request, default is 20<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**feeds:** table for define your csv import and export, see folder install in Masala root folder<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**help:** table for help for user<br>
