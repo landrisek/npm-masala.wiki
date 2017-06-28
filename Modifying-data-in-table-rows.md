@@ -13,4 +13,4 @@ $callback = function (IBuilder $builder, array $row) {<br>
 can be replaced by:<br>
 `date` AS table.date, SUM(fc_transactions.amount) / (SELECT DISTINC(FORMAT_DATE(table.date, "Y.m.d.") WHERE date >= `date`)<br>
 However, latter mentioned would have more expensive performance. If you overwrite string value in row to array, its values will be used as properties in react component including onChange, onClick, etc. values.<br>
-->callback('column', function(IBuilder $builder, array $row) { $row['column'] = ['value' => $row['column'], 'type' => 'text']; return $row; })
+->callback('column', function(IBuilder $builder, array $row) { $row['column'] = ['value' => $row['column'], 'tag'=>'input',attributes'=>['type' => 'text']]; return $row; })
