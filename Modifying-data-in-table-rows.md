@@ -3,5 +3,5 @@ You can replace value in rows with callbacks. In callback is passed IBuilder and
 $callback = function($builder, $row) { if(null == $row['column']) { return $row['alternate']; } else { return $row['column']; }};
 $callback = function($builder, $row) { if(null == $row['column']) { return $row['alternate']; } else { return $row['column']; }};
 $this->grid->select(['column'=>'column','alternate'=>'alternate@hidden')<br>
-&nbsp;&nbsp;&nbsp;&nbsp;->callback('column2'=> function($value) { return $value / 2; }<br>
-&nbsp;&nbsp;&nbsp;&nbsp;->callback('column'=> $callback<br>
+&nbsp;&nbsp;&nbsp;&nbsp;->callback('column2'=> function($value) { return $value / 2; })<br>
+&nbsp;&nbsp;&nbsp;&nbsp;->callback('column'=> $callback)<br>
