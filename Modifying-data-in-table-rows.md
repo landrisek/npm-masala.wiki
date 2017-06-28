@@ -2,7 +2,7 @@
 You can replace value in rows with callbacks. In callback is passed IBuilder and row data in array format. No other data is allowed. It is considered for best practice to type callback parameters for future DI implementation in Masala<br>
 $this->grid->select(['column'=>'column','alternate'=>'alternate@hidden')<br>
 &nbsp;&nbsp;&nbsp;&nbsp;->callback(function(IBuilder $builder, array $row) { if(null == $row['column']) { $row['column'] = $row['alternate']; } return $row; };)<br>
-Note that callbacks modify rows **after** fetching data, so filter and sorting does not aplly to this data. You have to define same callback as third argument in where method. Or you can use @unfilter for these cases. You can also achieve similar results to use modification inside SQL query.<br>
+Note that callbacks modify rows **after** fetching data, so filter and sorting does not apply to this data. You have to define same callback as third argument in callback method. Or you can use @unfilter for these cases. You can also achieve similar results to use modification inside SQL query.<br>
 E.g.<br>
 $callback = function (IBuilder $builder, array $row) {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$from = new DateTime($builder->getFilter($this->transactions . '.date >='));<br>
