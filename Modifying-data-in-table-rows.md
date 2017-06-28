@@ -1,5 +1,7 @@
 **NetteBuilder:alternate**
-You can use alternate method to replace value if fetched value is null or modify it with callback.<br>
+You can replace value in rows with callbacks. In callback is passed IBuilder and row data in array format. No other data is allowed. Key of callback have to exist in select statment to make clear on witch column should be callback applied. Only one callback per column is allowed.<br>
+$callback = function($builder, $row) { if(null == $row['column']) { return $row['alternate']; } else { return $row['column']; }};
+$callback = function($builder, $row) { if(null == $row['column']) { return $row['alternate']; } else { return $row['column']; }};
 $this->grid->select(['column'=>'column','alternate'=>'alternate@hidden')<br>
-&nbsp;&nbsp;&nbsp;&nbsp;->alternate('column'=>'alternate')<br>
-&nbsp;&nbsp;&nbsp;&nbsp;->callback('column'=> function($value) { return $value / 2; }<br>
+&nbsp;&nbsp;&nbsp;&nbsp;->callback('column2'=> function($value) { return $value / 2; }<br>
+&nbsp;&nbsp;&nbsp;&nbsp;->callback('column'=> $callback<br>
