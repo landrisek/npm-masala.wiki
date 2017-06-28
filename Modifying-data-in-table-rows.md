@@ -14,5 +14,5 @@ $callback = function (IBuilder $builder, array $row) {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;return $row;<br>
 &nbsp;&nbsp;&nbsp;&nbsp;};<br>
 can be replaced by:<br>
-SUM(fc_transactions.amount) / (SELECT DISTINC(FORMAT_DATE(fc_transactions.date, "Y.m.d.") WHERE date >= `date`)<br>
+`date` AS table.date, SUM(fc_transactions.amount) / (SELECT DISTINC(FORMAT_DATE(table.date, "Y.m.d.") WHERE date >= `date`)<br>
 However, latter mentioned would have more expensive performance.
