@@ -5,3 +5,14 @@ $callback = function($builder, $row) { if(null == $row['column']) { return $row[
 $this->grid->select(['column'=>'column','alternate'=>'alternate@hidden')<br>
 &nbsp;&nbsp;&nbsp;&nbsp;->callback('column2'=> function($value) { return $value / 2; })<br>
 &nbsp;&nbsp;&nbsp;&nbsp;->callback('column'=> $callback)<br>
+Note that callbacks modify rows **after** fetching data, so filter and sorting does not aplly to this data. Thus it is recommended to use @unfilter for these cases. If you want enable filter, better practice is to use modification inside SQL query.<br>
+E.g.<br>
+$callback = function (IBuilder $builder, array $row) {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$from = new DateTime($builder->getFilter($this->transactions . '.date >='));<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$to = new DateTime($builder->getFilter($this->transactions. '.date <='));<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$row['average'] = round($row['sold'] / $from->diff($to)->format('%a'), 2);<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;return $row;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;};<br>
+can be replaced by:<br>
+SUM(fc_transactions.amount) / (SELECT DISTINC(FORMAT_DATE(fc_transactions.date, "Y.m.d.") WHERE date >= `date`)<br>
+However, latter mentioned would have more expensive performance.
