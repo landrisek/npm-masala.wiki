@@ -2,7 +2,7 @@
 You can replace value in rows with callbacks. In callback is passed IBuilder and row data in array format. No other data is allowed. It is considered for best practice to type callback parameters for future DI implementation in Masala<br>
 $this->grid->select(['column'=>'column','alternate'=>'alternate@hidden')<br>
 &nbsp;&nbsp;&nbsp;&nbsp;->callback(function(IBuilder $builder, array $row) { if(null == $row['column']) { $row['column'] = $row['alternate']; } return $row; };)<br>
-Note that callbacks modify rows **after** fetching data, so filter and sorting does not apply to this data. You have to define same callback as third argument in callback method. Or you can use @unfilter for these cases. You can also achieve similar results to use modification inside SQL query.<br>
+Note that callbacks modify rows **after** fetching data, so filter and sorting does not apply to this data. You have to define same callback for filtering as third argument in callback method. Or you can use @unfilter for these cases. You can also achieve similar results to use modification inside SQL query.<br>
 E.g.<br>
 $callback = function (IBuilder $builder, array $row) {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$from = new DateTime($builder->getFilter($this->transactions . '.date >='));<br>
@@ -12,4 +12,5 @@ $callback = function (IBuilder $builder, array $row) {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;};<br>
 can be replaced by:<br>
 `date` AS table.date, SUM(fc_transactions.amount) / (SELECT DISTINC(FORMAT_DATE(table.date, "Y.m.d.") WHERE date >= `date`)<br>
-However, latter mentioned would have more expensive performance.
+However, latter mentioned would have more expensive performance. If you overwrite string value in row to array, its values will be used as properties in react component including onChange, onClick, etc. values.<br>
+->callback('column', function(IBuilder $builder, array $row) { $row['column'] = ['value' => $row['column'], 'type' => 'text']; return $row; })
