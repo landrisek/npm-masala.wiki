@@ -18,21 +18,12 @@ $this->grid->table('table')<br>
 @unfilter (does not render filter for given column)<br>
 
 ### Available annotations in Masala Grid only<br>
-@image (render as image tag with column content in src attribute)<br>
 @hidden (does not render nor select column from table)<br>
-@join:table.column (join table same name as presenter action and column demo on annoted column)<br>
-@select (create select box in grid row)<br>
-@select:child_row (create select box in grid and reset child row onchange)<br>
-@style (include cell content as css style)<br>
-@svg (render cell content as coordinates in json for svg polyline)<br>
 @text (render text input in grid row)<br>
 @textarea (rendet textarea input in grid row)<br>
 @unrender (select column for filtering and where clause but not render in grid)<br>
-@url=Module:Presenter:action (add presenter action using alias column AS url_id as parameters)<br>
-
 
 ### Available annotations in both Masala EditForm only<br>
-@cke3 (enable CKEditor 3 instead of CKEditor 4)<br>
 @disable (render but disable column)<br>
 @multiupload (->addMultipleUpload)<br>
 @onchange (->setAttribute("onchange", "submit()")<br>
