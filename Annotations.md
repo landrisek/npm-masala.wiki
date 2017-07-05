@@ -4,12 +4,11 @@ Key of array is alias use in SQL as "...FROM table.column AS `alias`..."<br>
 and also as first argument for \Nette\Localization\Itranslator::translate method<br>
 $this->grid->table('table')<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;->select('alias'=>'table.column@annotation')<br>
-### Available annotations in both Masala Grid and EditForm<br>
+
+### Annotations in filtering through IBuilder::select<br>
 @Api:Demo (not show column in all actions of ApiModule\DemoPresenter)<br>
 @Api:Demo:default (not show column in default action of ApiModule\DemoPresenter)<br>
 @addMultiSelect (create multiselect from table column)<br>
-
-### Annotations in filtering through IBuilder::select<br>
 @addDate (add datetimepicker as filter)<br>
 @addCheckbox (add checkbox as filter)<br>
 @addSelect (add selectbox as filter)<br>
@@ -22,6 +21,9 @@ $this->grid->table('table')<br>
 @unrender (select column for filtering and where clause but not render in grid)<br>
 
 ### Annotations in IRowBuilder:select for Masala\EditForm<br>
+@Api:Demo (not show column in all actions of ApiModule\DemoPresenter)<br>
+@Api:Demo:default (not show column in default action of ApiModule\DemoPresenter)<br>
+@addMultiSelect (create multiselect from table column)<br>
 @disable (render but disable column)<br>
 @multiupload (->addMultipleUpload)<br>
 @onchange (->setAttribute("onchange", "submit()")<br>
