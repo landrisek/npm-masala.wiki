@@ -19,4 +19,5 @@ $this->grid->implode('column','value for implode');<br>
 &nbsp;&nbsp;&nbsp;&nbsp;return $row; })<br>
 &nbsp;&nbsp;&nbsp;&nbsp;->onBuild('column2', function (IBuilder $builder, array $row) {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$row['column'] = ['Attributes'=>['value'=>$row['column']],<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;'Tag' => 'input'];})<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;'Tag' => 'input'];<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;return $row; })<br>
