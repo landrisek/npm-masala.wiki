@@ -18,4 +18,4 @@ However, latter mentioned would have more expensive performance. If you overwrit
 ->onBuild('column', function(IBuilder $builder, array $row) { $row['column'] = ['value' => $row['column'], 'tag'=>'input',Attributes'=>['type' => 'text']]; return $row; })<br>
 **IBuilder::fetch**<br>
 You can modify final data including styles with callback. In callback is passed IBuilder and row data in array format. No other data is allowed. It is considered for best practice to type callback parameters for future DI implementation in Masala<br>
-**IBuilder::onUpdate**<br>
+**IBuilder::update**<br>
