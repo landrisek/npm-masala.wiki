@@ -12,9 +12,9 @@ $this->grid->implode('column','value for implode');<br>
 &nbsp;&nbsp;&nbsp;&nbsp;$row['column']['Attributes']['style'] = ['color'=>'red']; <br>
 &nbsp;&nbsp;&nbsp;&nbsp;return $row; })<br>
 **Html in cell:** $this->grid->onBuild('column', function (IBuilder $builder, array $row) {<br>
-&nbsp;&nbsp;&nbsp;&nbsp;$row['column'] = ['Attributes'=>['href'=>'myUrl/?id='.$row['id']],
-&nbsp;&nbsp;&nbsp;&nbsp;'Label' => $row['column'],
-&nbsp;&nbsp;&nbsp;&nbsp;'Tag' => 'a'];
+&nbsp;&nbsp;&nbsp;&nbsp;$row['column'] = ['Attributes'=>['href'=>'myUrl/?id='.$row['id']],<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;'Label' => $row['column'],<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;'Tag' => 'a'];<br>
 &nbsp;&nbsp;&nbsp;&nbsp;}<br>
 &nbsp;&nbsp;&nbsp;&nbsp;return $row; })<br>
 &nbsp;&nbsp;&nbsp;&nbsp;->onBuild('column2', function (IBuilder $builder, array $row) {<br>
