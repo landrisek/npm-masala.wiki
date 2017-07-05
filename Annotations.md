@@ -9,7 +9,7 @@ $this->grid->table('table')<br>
 @Api:Demo:default (not show column in default action of ApiModule\DemoPresenter)<br>
 @addMultiSelect (create multiselect from table column)<br>
 
-### Available annotations in Masala FilterForm only<br>
+### Annotations in filtering through IBuilder::select<br>
 @addDate (add datetimepicker as filter)<br>
 @addCheckbox (add checkbox as filter)<br>
 @addSelect (add selectbox as filter)<br>
@@ -17,13 +17,11 @@ $this->grid->table('table')<br>
 @fetch (set first available default value in FilterForm)<br>
 @unfilter (does not render filter for given column)<br>
 
-### Available annotations in Masala Grid only<br>
+### Annotations in filtering through IBuilder::select<br>
 @hidden (does not render nor select column from table)<br>
-@text (render text input in grid row)<br>
-@textarea (rendet textarea input in grid row)<br>
 @unrender (select column for filtering and where clause but not render in grid)<br>
 
-### Available annotations in both Masala EditForm only<br>
+### Annotations in IRowBuilder:select for Masala\EditForm<br>
 @disable (render but disable column)<br>
 @multiupload (->addMultipleUpload)<br>
 @onchange (->setAttribute("onchange", "submit()")<br>
