@@ -3,13 +3,21 @@
 **Multicolumn default order**: $this->grid->order('column1'=>'DESC', 'column2'=>'ASC');<br>
 **Append rows**: $this->grid->implode('original piece of query','new piece of query');<br>
 $this->grid->implode('column','value for implode');<br>
-**Style rows:** $this->grid->onBuild('average', function (IBuilder $builder, array $row) {<br>
-&nbsp;&nbsp;&nbsp;&nbsp;if('active' == $row['status']) {<br>
+**Style rows:** $this->grid->onBuild('column', function (IBuilder $builder, array $row) {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;if(...) {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$row['style'] = ['color'=>'red']; <br>
 &nbsp;&nbsp;&nbsp;&nbsp;}<br>
 &nbsp;&nbsp;&nbsp;&nbsp;return $row; })<br>
-**Style cell:** $this->grid->onBuild('average', function (IBuilder $builder, array $row) {<br>
-&nbsp;&nbsp;&nbsp;&nbsp;if('active' == $row['status']) {<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$row['status']['Attributes']['style'] = ['color'=>'red']; <br>
+**Style cell:** $this->grid->onBuild('column', function (IBuilder $builder, array $row) {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;$row['column']['Attributes']['style'] = ['color'=>'red']; <br>
+&nbsp;&nbsp;&nbsp;&nbsp;return $row; })<br>
+**Html in cell:** $this->grid->onBuild('column', function (IBuilder $builder, array $row) {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;$row['column'] = ['Attributes'=>['href'=>'myUrl/?id='.$row['id']],
+&nbsp;&nbsp;&nbsp;&nbsp;'Label' => $row['column'],
+&nbsp;&nbsp;&nbsp;&nbsp;'Tag' => 'a'];
 &nbsp;&nbsp;&nbsp;&nbsp;}<br>
 &nbsp;&nbsp;&nbsp;&nbsp;return $row; })<br>
+&nbsp;&nbsp;&nbsp;&nbsp;->onBuild('column2', function (IBuilder $builder, array $row) {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;$row['column'] = ['Attributes'=>['value'=>$row['column']],
+&nbsp;&nbsp;&nbsp;&nbsp;'Tag' => 'input'];
+&nbsp;&nbsp;&nbsp;&nbsp;}<br>
