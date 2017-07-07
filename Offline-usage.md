@@ -1,1 +1,0 @@
-Masala is able to save data given in grid inputs rendered by annotations @text ([see annotations](https://github.com/landrisek/Masala/wiki/Annotations)) to local storage. This can be used to load this data and still show something to user even if he or she is offline.
