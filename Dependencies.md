@@ -1,6 +1,4 @@
-### Vendor dependencies: 
-nette framework, latte, MultipleFileupload<br>
-### Bower dependencies: 
-bootstrap framework, jquery, jQueryRangeSlider, CKEditor <br>
-### Node dependencies: 
-react, webpack<br>
+### PHP Vendor dependencies: 
+[Nette framework](https://nette.org/)<br>
+### JS Node dependencies: 
+[react](https://facebook.github.io/react/), [webpack](https://webpack.js.org/), [bootstrap framework](http://getbootstrap.com/)<br>
