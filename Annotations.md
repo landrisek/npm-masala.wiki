@@ -19,6 +19,7 @@ $this->grid->table('table')<br>
 ### Annotations in filtering through IBuilder::select<br>
 @hidden (does not render nor select column from table)<br>
 @unrender (select column for filtering and where clause but not render in grid)<br>
+@summary (final summary for given column by SUM statement without offset limitation)<br>
 
 ### Annotations in IRowBuilder:select for Masala\EditForm<br>
 @Api:Demo (not show column in all actions of ApiModule\DemoPresenter)<br>
