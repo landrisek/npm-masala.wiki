@@ -8,19 +8,15 @@ IBuild::build(array $row) {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;if(...) {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$row['style'] = ['color'=>'red']; <br>
 &nbsp;&nbsp;&nbsp;&nbsp;}<br>
-&nbsp;&nbsp;&nbsp;&nbsp;return $row; )<br>
+&nbsp;&nbsp;&nbsp;&nbsp;return $row; }<br>
 **Style cell:**<br> 
 IBuil::build(array $row) {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;$row['column']['Attributes']['style'] = ['color'=>'red']; <br>
-&nbsp;&nbsp;&nbsp;&nbsp;return $row; })<br>
+&nbsp;&nbsp;&nbsp;&nbsp;return $row; }<br>
 **Html in cell:**<br> 
 IBuild::build(array $row) {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;$row['column'] = ['Attributes'=>['href'=>'myUrl/?id='.$row['id']],<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;'Label' => $row['column'],<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;'Tag' => 'a'];<br>
 &nbsp;&nbsp;&nbsp;&nbsp;}<br>
-&nbsp;&nbsp;&nbsp;&nbsp;return $row; )<br>
-&nbsp;&nbsp;&nbsp;&nbsp;->onBuild('column2', function (IBuilder $builder, array $row) {<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$row['column'] = ['Attributes'=>['value'=>$row['column']],<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;'Tag' => 'input'];<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;return $row; })<br>
+&nbsp;&nbsp;&nbsp;&nbsp;return $row; }<br>
