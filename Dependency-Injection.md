@@ -1,6 +1,6 @@
 ### Injection<br>
 First inject IBuilder and IRowBuilder.<br>
-/** @var \Masala\IBuilder */<br>
+/*** @var \Masala\IBuilder */<br>
 &nbsp;&nbsp;&nbsp;&nbsp;public $grid;<br>
 /** @var \Masala\IRowBuilder */<br>
 &nbsp;&nbsp;&nbsp;&nbsp;public $row;<br>
