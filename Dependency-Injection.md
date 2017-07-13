@@ -1,8 +1,8 @@
 ### Injection<br>
 First inject IBuilder and IRowBuilder.<br>
-/** @var \Masala\IBuilder */<br>
+/** @var \Masala\IBuilder * /<br>
 &nbsp;&nbsp;&nbsp;&nbsp;public $grid;<br>
-/*** @var \Masala\IRowBuilder */<br>
+/*** @var \Masala\IRowBuilder * /<br>
 &nbsp;&nbsp;&nbsp;&nbsp;public $row;<br>
 There are kinds of value objects holding your SQL or noSQL queries before fetching. Injection of grid and edit row components is following:<br>
 /** @var \Masala\IMasalaFactory @inject */<br>
