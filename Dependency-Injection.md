@@ -20,8 +20,3 @@ protected function createComponentAnotherMasala() {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;return $this->MasalaFactory->cloned()->create()<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;->setGrid($this->anotherGrid);<br>
 }<br>
-### Slider<br>
-Use third argument in IBuilder::where method to create min and max range filter (data or numeric):<br>
-$this->grid->where('column >', 10, 20);<br>
-### Annotations<br>
-Annotation in select statemnt of colum comments are very powerfull and effective functionality which can change Masala datagrid without touching your code just by configuring through. See for more.
