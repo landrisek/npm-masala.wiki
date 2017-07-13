@@ -1,6 +1,0 @@
-As Masala\ReactForm need to concat keys with numerics values with underscore (e.g. "_6"), Masala\IRowBuilder must treat this in update methods. This is provide in automatic test RowBuilder.phpt and depend on setting primary keys for testUser in config:<br>
-**parameters:**<br>
-&nbsp;&nbsp;&nbsp;&nbsp;**mockService**<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;testUser: ['primaryColumn':26]<br>
-Test keep this magic under control.<br>
-RowBuilder also overload all fetched columns as public properties, so it can be uses as ActiveRow. E.g., call $this->row->id would return id value of given row. To detect conflict of this public overloaded properties and private overload properties, there is InvalidStateException called also by automatic tests if conflict occured. All private properties of IRowBuilder begin on "row" (rowData, etc.) to avoid conflict. As long as you keep code standard to not using big letters in your name columns, you should be fine. However it means you should not have columns in your tables with same name as any private IRowbuilder stated   [here](https://github.com/landrisek/Masala/blob/master/services/RowBuilder.php). It is price for starightforward calling of columns from IRowBuilder<br> 
