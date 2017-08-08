@@ -16,3 +16,9 @@ JSON with key 0 shows how to define action for any controller, key 1 for current
 &nbsp;&nbsp;&nbsp;&nbsp;}<br>
 On $this->payload->remove will remove proccessed row. On $this->payload->submit will invalidate whole grid.<br>
 Use [bootstrap default icons](http://fontawesome.io/icons/) for icon display and class "hide" for not display any action.<br>
+### Enable default edit and delete action method in controller<br>
+$this->grid->actions(['edit', 'delete']);<br>
+or:<br>
+$this->grid->actions(Masala\IEdit);<br>
+### Enable default add action method in controller:<br>
+$this->grid->dialogs(['edit']);<br>
