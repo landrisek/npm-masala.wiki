@@ -30,3 +30,4 @@ $this->grid->table('table')<br>
 @onchange (->setAttribute("onchange", "submit()")<br>
 @upload (->addUpload)<br>
 @unedit (does not render column)<br>
+@email (email validator)<br>
