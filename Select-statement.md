@@ -31,3 +31,4 @@ $this->grid->table('table')<br>
 @upload (->addUpload)<br>
 @unedit (does not render column)<br>
 @email (email validator)<br>
+@required (->isRequired)<br>
