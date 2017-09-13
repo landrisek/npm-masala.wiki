@@ -4,7 +4,9 @@ Key of array is alias use in SQL as "...FROM table.column AS `alias`..."<br>
 and also as first argument for \Nette\Localization\Itranslator::translate method<br>
 $this->grid->table('table')<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;->select('alias'=>'table.column@annotation')<br>
-
+### Mock column for IBuild, IUpdate, IFilter:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;->select('alias'=>'@annotation')<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;->select('alias'=>null)<br>
 ### Annotations in filtering through IBuilder::select<br>
 @Api:Demo (not show column in all actions of ApiModule\DemoPresenter)<br>
 @Api:Demo:default (not show column in default action of ApiModule\DemoPresenter)<br>
