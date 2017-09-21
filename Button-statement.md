@@ -7,5 +7,6 @@ Should return array wiht component values, Masala will run action MyListener:pus
 Will be run on given button<br>
 **Examples**<br>
 &nbsp;&nbsp;&nbsp;&nbsp;public function getButtons(): array {<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;        return ['submit' => ['class' => 'btn btn-default', 'label' => $this->translatorModel->translate('approve choice'), 'link' => 'listen', 'width' => '0', 'onClick' => 'push']];<br>
+&nbsp;&nbsp;&nbsp;&nbsp;return ['submit' => ['class' => 'btn btn-default',<br> 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;'label' => $this->translatorModel->translate('approve choice'), &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;'width' => '0']];<br>
 }<br>
