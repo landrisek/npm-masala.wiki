@@ -6,6 +6,6 @@ Should return array. If value is integer, Masala will run action MyListener:list
 **IListener::listen**<br>
 Will be run on given keycode or button.
 **Examples**<br>
-&nbsp;&nbsp;&nbsp;&nbsp;public function getKeys(): array {
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;return ['submit' => ['class' => 'btn btn-success', 'label' => 'listen', 'link' => 'listen', 'width' => '0', 'onClick' => 'listen']];
-}
+&nbsp;&nbsp;&nbsp;&nbsp;public function getKeys(): array {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;return ['submit' => ['class' => 'btn btn-success', 'label' => 'listen', 'link' => 'listen', 'width' => '0', 'onClick' => 'listen']];<br>
+}<br>
