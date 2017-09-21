@@ -8,5 +8,5 @@ Will be run on given button<br>
 **Examples**<br>
 &nbsp;&nbsp;&nbsp;&nbsp;public function getButtons(): array {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;return ['submit' => ['class' => 'btn btn-default',<br> 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;'label' => $this->translatorModel->translate('approve choice'), &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;'width' => '0']];<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;'label' => $this->translatorModel->translate('approve choice'),<br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;'width' => '0']];<br>
 }<br>
