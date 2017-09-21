@@ -1,0 +1,11 @@
+**Add Button**<br>
+$mymyButton = new MyButtons implements Masala\IButton;<br>
+$this->builder->button($myButton);<br>
+**IButton::getButtons**<br>
+Should return array wiht component values, Masala will run action MyListener:push on given button.<br>
+**IListener::push**<br>
+Will be run on given button<br>
+**Examples**<br>
+&nbsp;&nbsp;&nbsp;&nbsp;public function getButtons(): array {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;        return ['submit' => ['class' => 'btn btn-default', 'label' => $this->translatorModel->translate('approve choice'), 'link' => 'listen', 'width' => '0', 'onClick' => 'push']];<br>
+}<br>
