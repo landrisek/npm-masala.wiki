@@ -21,7 +21,7 @@ $this->grid->table('table')<br>
 ### Annotations in filtering through IBuilder::select<br>
 @hidden (does not render nor select column from table)<br>
 @unrender (select column for filtering and where clause but not render in grid)<br>
-@style{float:left} (style for filter input in VALID json)<br>
+@style{"float:"left"} (style for filter input in VALID json)<br>
 @summary (final summary for given column by SUM statement without offset limitation)<br>
 
 ### Annotations in IRowBuilder:select for Masala\EditForm<br>
