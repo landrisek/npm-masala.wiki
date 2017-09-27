@@ -3,8 +3,8 @@ $mymyButton = new MyButtons implements Masala\IButton;<br>
 $this->builder->button($myButton);<br>
 **IButton::getButtons**<br>
 Should return array wiht component values, Masala will run action MyListener:push on given button.<br>
-**IListener::push**<br>
-Will be run on given button<br>
+**IButton::push**<br>
+Will be run on given button. Return array with keys rows, offset and optional message. If message is given, it will not proceed and return only alert message.<br>
 **Examples**<br>
 &nbsp;&nbsp;&nbsp;&nbsp;public function getButtons(): array {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;return ['submit' => ['class' => 'btn btn-default',<br> 
