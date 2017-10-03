@@ -11,8 +11,8 @@ public **actionDefault**($value) {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;$this->grid->table('table')<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;->export(true);<br>
 }<br>
-to exclude column from export use @hidden,@unrender or @unexport annotation in [select statment](https://github.com/landrisek/Masala/wiki/Select-statement)<br>
-->select(['column' => 'table.column@unexport'])
+to exclude column from export use @hidden,@unrender or @unexport annotation in [select statment](https://github.com/landrisek/Masala/wiki/Select-statement):<br>
+->select(['column' => 'table.column@unexport'])<br>
 ### Import<br>
 Define your **own ImportService implementing Masala\IImportService** and pass it as parameter to export method:<br>
 /** @var MyImportService @inject */<br>
