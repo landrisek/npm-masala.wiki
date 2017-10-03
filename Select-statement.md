@@ -17,12 +17,11 @@ $this->grid->table('table')<br>
 @addText (add text input as filter)<br>
 @fetch (set first available default value in FilterForm)<br>
 @unfilter (does not render filter for given column)<br>
-
-### Annotations in filtering through IBuilder::select<br>
 @hidden (does not render nor select column from table)<br>
 @unrender (select column for filtering and where clause but not render in grid)<br>
 @style{"float":"left"} (style for filter input in VALID json)<br>
 @summary (final summary for given column by SUM statement without offset limitation)<br>
+@unexport (exclude from export if enabled with [export method](https://github.com/landrisek/Masala/wiki/Imports-and-export))<br>
 
 ### Annotations in IRowBuilder:select for Masala\EditForm<br>
 @Api:Demo (not show column in all actions of ApiModule\DemoPresenter)<br>
