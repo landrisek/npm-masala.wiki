@@ -35,7 +35,7 @@ In config.neon:<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;select: GET_FORMAT(DATE,"EUR")<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;query: Y-m-d<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;text: 'd.m.Y H:i:s'<br>
-Edit formats are used in EditForm, select in filter SelectBox, query in database queries and text in filter input text.
+Edit formats are used in EditForm, select in filter SelectBox, query in database queries and text in filter input text.<br>
 **Url default parameters**<br>
 To run default filtering:<br>
 <a href={plink 'Presenter:action', 'masala-spice'=>'{"column":["key"]}'} ><br>
