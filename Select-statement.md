@@ -15,6 +15,7 @@ $this->grid->table('table')<br>
 @addCheckbox (add checkbox as filter)<br>
 @addSelect (add selectbox as filter)<br>
 @addText (add text input as filter)<br>
+@atrributes{"class":"form-control datetimepicker"} (attributes of filter in VALID json)<br>
 @fetch (set first available default value in FilterForm)<br>
 @unfilter (does not render filter for given column)<br>
 @hidden (does not render nor select column from table)<br>
