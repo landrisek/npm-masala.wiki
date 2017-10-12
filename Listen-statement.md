@@ -8,4 +8,4 @@ Will be run on given keycode<br>
 **Examples**<br>
 &nbsp;&nbsp;&nbsp;&nbsp;public function getKeys(): array {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;return [13];<br>
-}<br>
+&nbsp;&nbsp;&nbsp;&nbsp;}<br>
