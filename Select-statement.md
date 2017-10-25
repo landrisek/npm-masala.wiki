@@ -35,3 +35,4 @@ $this->grid->table('table')<br>
 @unedit (does not render column)<br>
 @email (email validator)<br>
 @required (->isRequired)<br>
+@textarea (->addTextArea)<br>
