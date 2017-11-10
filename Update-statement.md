@@ -5,3 +5,5 @@ In case you need independent filter process in Masala\IFetch:<br>
 $this->grid->table('table')
 &nbsp;&nbsp;&nbsp;&nbsp;->select('alias'=>null)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;->select('alias'=>'@annotation')<br>
+**Exceptions**<br>
+Alias name _column_ in select statement is reservered for [update method in react Grid clas](https://github.com/landrisek/Masala/blob/master/react/Grid.jsx#L858). 
