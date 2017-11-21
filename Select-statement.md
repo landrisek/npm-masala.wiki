@@ -14,6 +14,7 @@ $this->grid->table('table')<br>
 @addDate (add datepicker as filter)<br>
 @addDateTime (add datetimepicker as filter)<br>
 @addCheckbox (add checkbox as filter)<br>
+@addRange (add date range as filter)<br>
 @addSelect (add selectbox as filter)<br>
 @addText (add text input as filter)<br>
 @atrributes{"class":"form-control datetimepicker"} (attributes of filter in VALID json)<br>
