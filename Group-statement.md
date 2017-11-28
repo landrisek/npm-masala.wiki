@@ -1,1 +1,1 @@
-$this->grid->order(['column1Alias','column2Alias']);<br>
+$this->grid->group(['column1Alias','column2Alias']);<br>
