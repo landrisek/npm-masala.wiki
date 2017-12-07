@@ -6,17 +6,16 @@ $this->grid->table('table')
 &nbsp;&nbsp;&nbsp;&nbsp;->select('alias'=>null)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;->select('alias'=>'@annotation')<br>
 **Exceptions**<br>
-Alias name __key_ in select statement is reservered for [update method in react Grid clas](https://github.com/landrisek/Masala/blob/master/react/Grid.jsx#L858). Accidental owewriting is secured by exception in [php class Builder](https://github.com/landrisek/Masala/blob/master/services/Builder.php#L178).
 **More checkboxes in one row**<br>
 Can be treated in Masala\IUpdate like this:<br>
 /** @return array */<br>
-&nbsp;&nbsp;&nbsp;&nbsp;public function update(array $row) {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;public function update(string $key, array $row): IBuilder {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if(false != $row[$row['_key']]['Attributes']['checked']) {<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$this->myModel->update($row[$row['_key']], [$row['_key'] => 0]);<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$this->myModel->update($row[$key], [$key => 0]);<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$row[$row['_key']]['Attributes']['checked'] = false;<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;} else {<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$this->myModel->update($row[$row['_key']], [$row['_key'] => 1]);<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$row[$row['_key']]['Attributes']['checked'] = 'checked';<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$this->myModel->update($row[$key], [$key => 1]);<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$row[$key]['Attributes']['checked'] = 'checked';<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;return $row;<br>
 &nbsp;&nbsp;&nbsp;&nbsp;}<br>
