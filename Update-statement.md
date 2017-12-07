@@ -10,7 +10,7 @@ $this->grid->table('table')
 Can be treated in Masala\IUpdate like this:<br>
 /** @return array */<br>
 &nbsp;&nbsp;&nbsp;&nbsp;public function update(string $key, array $row): IBuilder {<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if(false != $row[$row['_key']]['Attributes']['checked']) {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if(false != $row[$key]['Attributes']['checked']) {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$this->myModel->update($row[$key], [$key => 0]);<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$row[$row['_key']]['Attributes']['checked'] = false;<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;} else {<br>
