@@ -8,7 +8,7 @@ IBuild::build(array $row) {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;if(...) {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$row['style'] = ['color'=>'red']; <br>
 &nbsp;&nbsp;&nbsp;&nbsp;}<br>
-&nbsp;&nbsp;&nbsp;&nbsp;return $row;<<br> 
+&nbsp;&nbsp;&nbsp;&nbsp;return $row;<br> 
 }<br>
 **Style cell:**<br> 
 IBuil::build(array $row) {<br>
@@ -22,6 +22,12 @@ IBuild::build(array $row) {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;'Tag' => 'a'];<br>
 &nbsp;&nbsp;&nbsp;&nbsp;}<br>
 &nbsp;&nbsp;&nbsp;&nbsp;return $row;<br> 
+}<br>
+**Checkbox:**<br>
+if(1 == $row['submit']) {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;$row['submit'] = ['Attributes' => ['checked' => 'checked', 'value' => 1, 'type' => 'checkbox'],'Tag' => 'input'];<br>
+} else if(0 == $row['submit']) {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;$row['submit'] = ['Attributes' => ['value' => 0, 'type' => 'checkbox'],'Tag' => 'input'];<br>
 }<br>
 **Mock filter by NULL in select statement**<br>
 In case you need independent filter process in Masala\IFetch:<br>
