@@ -1,12 +1,12 @@
 ### Custom action method<br>
 Use [build statement](https://github.com/landrisek/Masala/wiki/Build-statement) and overload __actions_ key to create custom action methods:<br>
-final class MyBuild implements IBuild {
-&nbsp;&nbsp;&nbsp;&nbsp;private $linkGenerator;
-&nbsp;&nbsp;&nbsp;&nbsp;private $translatorRepository;
-public function __construct(Nette\Application\LinkGenerator $linkGenerator, Nette\Localization\ITranslator $translatorRepository) {
-&nbsp;&nbsp;&nbsp;&nbsp;$this->linkGenerator = $linkGenerator;
-&nbsp;&nbsp;&nbsp;&nbsp;$this->translatorRepository = $translatorRepository;
-}
+final class MyBuild implements IBuild {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;private $linkGenerator;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;private $translatorRepository;<br>
+public function __construct(Nette\Application\LinkGenerator $linkGenerator, Nette\Localization\ITranslator $translatorRepository) {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;$this->linkGenerator = $linkGenerator;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;$this->translatorRepository = $translatorRepository;<br>
+}<br>
 /** @return array */
 public function build(array $row) {
 &nbsp;&nbsp;&nbsp;&nbsp;$row['_actions'] = ['variants' => ['Attributes' => ['className' => 'fa-hover fa fa-file-image-o',
