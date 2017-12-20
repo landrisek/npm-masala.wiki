@@ -7,8 +7,8 @@ public function __construct(Nette\Application\LinkGenerator $linkGenerator, Nett
 &nbsp;&nbsp;&nbsp;&nbsp;$this->linkGenerator = $linkGenerator;<br>
 &nbsp;&nbsp;&nbsp;&nbsp;$this->translatorRepository = $translatorRepository;<br>
 }<br>
-/** @return array */
-public function build(array $row) {
+/** @return array */<br>
+public function build(array $row) {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;$row['_actions'] = ['variants' => ['Attributes' => ['className' => 'fa-hover fa fa-file-image-o',
 &nbsp;&nbsp;&nbsp;&nbsp;'href' => $this->linkGenerator->link('Content:Default:variants'),
 &nbsp;&nbsp;&nbsp;&nbsp;'title' => $this->translatorRepository->translate('variants'),
