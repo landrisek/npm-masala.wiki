@@ -9,14 +9,14 @@ public function __construct(Nette\Application\LinkGenerator $linkGenerator, Nett
 }<br>
 /** @return array */<br>
 public function build(array $row) {<br>
-&nbsp;&nbsp;&nbsp;&nbsp;$row['_actions'] = ['variants' => ['Attributes' => ['className' => 'fa-hover fa fa-file-image-o',
-&nbsp;&nbsp;&nbsp;&nbsp;'href' => $this->linkGenerator->link('Content:Default:variants'),
-&nbsp;&nbsp;&nbsp;&nbsp;'title' => $this->translatorRepository->translate('variants'),
-&nbsp;&nbsp;&nbsp;&nbsp;'target' => '_blank'],
-&nbsp;&nbsp;&nbsp;&nbsp;'Label' => '',
-&nbsp;&nbsp;&nbsp;&nbsp;'Tag' => 'a']];
-&nbsp;&nbsp;&nbsp;&nbsp;return $row;
-}
+&nbsp;&nbsp;&nbsp;&nbsp;$row['_actions'] = ['variants' => ['Attributes' => ['className' => 'fa-hover fa fa-file-image-o',<br>
+&nbsp;&nbsp;&nbsp;&nbsp;'href' => $this->linkGenerator->link('Content:Default:variants'),<br>
+&nbsp;&nbsp;&nbsp;&nbsp;'title' => $this->translatorRepository->translate('variants'),<br>
+&nbsp;&nbsp;&nbsp;&nbsp;'target' => '_blank'],<br>
+&nbsp;&nbsp;&nbsp;&nbsp;'Label' => '',<br>
+&nbsp;&nbsp;&nbsp;&nbsp;'Tag' => 'a']];<br>
+&nbsp;&nbsp;&nbsp;&nbsp;return $row;<br>
+}<br>
 **In your controller (presenter) handler defined:**<br>
 &nbsp;&nbsp;&nbsp;&nbsp;public function handleUntrack() {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$data = $this->request->getPost();<br>
