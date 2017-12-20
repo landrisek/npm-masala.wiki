@@ -1,12 +1,22 @@
 ### Custom action method<br>
-Simply add actions.json file in valid json format to template folder of used presenter and used key of json as **optional** paramaters:<br>
-&nbsp;&nbsp;&nbsp;&nbsp;{"0":{"presenter":"App:Default","action":"default", "parameters":{"keyInUrl":"keyInRow"}, "label":"myCustomLabel", "class":"fa-hover fa fa-edit"},<br>
-&nbsp;&nbsp;&nbsp;&nbsp;"1":{"action":"default", "label":"myCustomLabel", "class":"fa-hover fa fa-file-text-o"},<br>
-&nbsp;&nbsp;&nbsp;&nbsp;"2":{"presenter":"Default","signal":"edit", "label":"myCustomLabel", "class":"fa-hover fa fa-file-text-o"},<br>
-&nbsp;&nbsp;&nbsp;&nbsp;"3":{"signal":"edit", "label":"myCustomLabel", "class":"fa-hover fa fa-file-text-o"},<br>
-&nbsp;&nbsp;&nbsp;&nbsp;"4":{"url":"columnHoldingUrl","label":"myCustomLabel"}}<br>
-&nbsp;&nbsp;&nbsp;&nbsp;"5":{"class":"hide"}}<br>
-JSON with key 0 shows how to define action for any controller, key 1 for current controller, key 2 for [handler](https://api.nette.org/2.4/Nette.Application.UI.ISignalReceiver.html) in controller run by ajax, key 3 for default Masala\GridHandler (edit or remove) key 4 used url as value in row defined by column, key 4 for none actions.<br>  
+Use [build statement](https://github.com/landrisek/Masala/wiki/Build-statement) and overload __actions_ key to create custom action methods:<br>
+final class MyBuild implements IBuild {
+&nbsp;&nbsp;&nbsp;&nbsp;private $linkGenerator;
+&nbsp;&nbsp;&nbsp;&nbsp;private $translatorRepository;
+public function __construct(Nette\Application\LinkGenerator $linkGenerator, Nette\Localization\ITranslator $translatorRepository) {
+&nbsp;&nbsp;&nbsp;&nbsp;$this->linkGenerator = $linkGenerator;
+&nbsp;&nbsp;&nbsp;&nbsp;$this->translatorRepository = $translatorRepository;
+}
+/** @return array */
+public function build(array $row) {
+&nbsp;&nbsp;&nbsp;&nbsp;$row['_actions'] = ['variants' => ['Attributes' => ['className' => 'fa-hover fa fa-file-image-o',
+&nbsp;&nbsp;&nbsp;&nbsp;'href' => $this->linkGenerator->link('Content:Default:variants'),
+&nbsp;&nbsp;&nbsp;&nbsp;'title' => $this->translatorRepository->translate('variants'),
+&nbsp;&nbsp;&nbsp;&nbsp;'target' => '_blank'],
+&nbsp;&nbsp;&nbsp;&nbsp;'Label' => '',
+&nbsp;&nbsp;&nbsp;&nbsp;'Tag' => 'a']];
+&nbsp;&nbsp;&nbsp;&nbsp;return $row;
+}
 **In your controller (presenter) handler defined:**<br>
 &nbsp;&nbsp;&nbsp;&nbsp;public function handleUntrack() {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$data = $this->request->getPost();<br>
