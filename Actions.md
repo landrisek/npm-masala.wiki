@@ -16,15 +16,6 @@ public function build(array $row): array {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;'Tag' => 'a']];<br>
 &nbsp;&nbsp;&nbsp;&nbsp;return $row;<br>
 }<br>
-**In your controller (presenter) handler defined:**<br>
-&nbsp;&nbsp;&nbsp;&nbsp;public function handleUntrack() {<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$data = $this->request->getPost();<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;...process your data logic...<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$this->payload->remove = true;<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$this->sendPayload()<br>
-&nbsp;&nbsp;&nbsp;&nbsp;}<br>
-On $this->payload->remove will remove proccessed row. On $this->payload->submit will invalidate whole grid.<br>
-Use [bootstrap default icons](http://fontawesome.io/icons/) for icon display and class "hide" for not display any action.<br>
 ### Enable default edit action method in controller<br>
 $this->grid->edit(new Masala\IEdit);<br>
 or:<br>
