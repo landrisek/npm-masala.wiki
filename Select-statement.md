@@ -18,23 +18,17 @@ $this->grid->table('table')<br>
 @addSelect (add selectbox as filter)<br>
 @addText (add text input as filter)<br>
 @atrributes{"class":"form-control datetimepicker"} (attributes of filter in VALID json)<br>
+@disable (render but disable column)<br>
+@email (email validator)<br>
 @fetch (set first available default value in FilterForm)<br>
-@unfilter (does not render filter for given column)<br>
 @hidden (does not render nor select column from table)<br>
-@unrender (select column for filtering and where clause but not render in grid)<br>
+@onchange (->setAttribute("onchange", "submit()")<br>
+@required (->isRequired)<br>
 @style{"float":"left"} (style for filter input in VALID json)<br>
 @summary (final summary for given column by SUM statement without offset limitation)<br>
+@unedit (does not render column in IRowFormFactory)<br>
+@unfilter (does not render filter for given column)<br>
+@unrender (select column for filtering and where clause but not render in grid)<br>
 @unexport (exclude from export if enabled with [export method](https://github.com/landrisek/Masala/wiki/Imports-and-export))<br>
-
-### Annotations in IRowBuilder:select for Masala\EditForm<br>
-@Api:Demo (not show column in all actions of ApiModule\DemoPresenter)<br>
-@Api:Demo:default (not show column in default action of ApiModule\DemoPresenter)<br>
-@addMultiSelect (create multiselect from table column)<br>
-@disable (render but disable column)<br>
-@multiupload (->addMultipleUpload)<br>
-@onchange (->setAttribute("onchange", "submit()")<br>
 @upload (->addUpload)<br>
-@unedit (does not render column)<br>
-@email (email validator)<br>
-@required (->isRequired)<br>
 @textarea (->addTextArea)<br>
