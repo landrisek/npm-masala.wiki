@@ -3,6 +3,7 @@ $graph = new MyGraph implements Masala\IGraph;<br>
 $this->builder->graph($graph);<br>
 **IChart::chart**<br>
 public class MyChart implements Masala\IChart {<br>
+<br>
 &nbsp;&nbsp;&nbsp;&nbsp;public function chart(array $spice, array $row): array {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;$date = date('Y-m-d', strtotime($row['date']));<br>
 &nbsp;&nbsp;&nbsp;&nbsp;$last = date('Y-m-d', strtotime("+1 month", strtotime($row['date'])));<br>
