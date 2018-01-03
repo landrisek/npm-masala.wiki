@@ -2,6 +2,7 @@
 $graph = new MyGraph implements Masala\IGraph;<br>
 $this->builder->graph($graph);<br>
 **IChart::chart**<br>
+<br>
 public class MyChart implements Masala\IChart {<br>
 <br>
 &nbsp;&nbsp;&nbsp;&nbsp;public function chart(array $spice, array $row): array {<br>
