@@ -5,3 +5,38 @@ Masala\IRow overload all fetched columns as public properties, so it can be uses
 **Mock filter by NULL in select statement**<br>
 In case you need independent filter process in Masala\IFetch:<br>
 $this->grid->table('table')->select('alias'=>null)<br>
+**Mock data**<br>
+$fetch = new MyFetch implements Masala\IFetch;<br>
+$this->builder->fetch($fetch);<br>
+**IFetch::fetch**<br>
+<br>
+public class MyFetch implements Masala\IFetch {<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;public function fetch(IBuilder $builder): array {<br>
+&nbsp;&nbsp;&nbsp;&nbsp; $offset = ($builder->getPost('offset') - 1) * $this->pagination;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;$now = strtotime('-' . $offset . ' month');<br>
+&nbsp;&nbsp;&nbsp;&nbsp;$date = strtotime('-' . $this->pagination . ' month', $now);<br>
+&nbsp;&nbsp;&nbsp;&nbsp;$months = [];<br>
+&nbsp;&nbsp;&nbsp;&nbsp;while($date < $now) {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$months[] = ['date' => date('M Y', $date)];<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$date = strtotime('+1 month', $date);<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;}<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;return $months<br>
+&nbsp;&nbsp;&nbsp;&nbsp;}<br>
+}<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;public function sum(IBuilder $builder): int {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;$date = strtotime(self::DATE);<br>
+&nbsp;&nbsp;&nbsp;&nbsp;$now = strtotime('now');<br>
+&nbsp;&nbsp;&nbsp;&nbsp;$sum = 1;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;while($date < $now) {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$sum++;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$date = strtotime('+1 month', $date);<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;}<br>
+
+
+
+
