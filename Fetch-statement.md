@@ -13,10 +13,10 @@ $this->builder->fetch($fetch);<br>
 public class MyFetch implements Masala\IFetch {<br>
 <br>
 &nbsp;&nbsp;&nbsp;&nbsp;public function fetch(IBuilder $builder): array {<br>
-&nbsp;&nbsp;&nbsp;&nbsp; $offset = ($builder->getPost('offset') - 1) * $this->pagination;<br>
-&nbsp;&nbsp;&nbsp;&nbsp;$now = strtotime('-' . $offset . ' month');<br>
-&nbsp;&nbsp;&nbsp;&nbsp;$date = strtotime('-' . $this->pagination . ' month', $now);<br>
-&nbsp;&nbsp;&nbsp;&nbsp;$months = [];<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$offset = ($builder->getPost('offset') - 1) * $this->pagination;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$now = strtotime('-' . $offset . ' month');<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$date = strtotime('-' . $this->pagination . ' month', $now);<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$months = [];<br>
 &nbsp;&nbsp;&nbsp;&nbsp;while($date < $now) {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$months[] = ['date' => date('M Y', $date)];<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$date = strtotime('+1 month', $date);<br>
