@@ -22,10 +22,8 @@ public class MyFetch implements Masala\IFetch {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$date = strtotime('+1 month', $date);<br>
 <br>
 &nbsp;&nbsp;&nbsp;&nbsp;}<br>
-<br>
 &nbsp;&nbsp;&nbsp;&nbsp;return $months<br>
 &nbsp;&nbsp;&nbsp;&nbsp;}<br>
-}<br>
 <br>
 &nbsp;&nbsp;&nbsp;&nbsp;public function sum(IBuilder $builder): int {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$date = strtotime(self::DATE);<br>
@@ -34,7 +32,6 @@ public class MyFetch implements Masala\IFetch {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;while($date < $now) {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$sum++;<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$date = strtotime('+1 month', $date);<br>
-<br>
 &nbsp;&nbsp;&nbsp;&nbsp;}<br>
 
 
