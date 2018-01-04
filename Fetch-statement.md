@@ -20,7 +20,8 @@ public class MyFetch implements Masala\IFetch {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;while($date < $now) {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$months[] = ['date' => date('M Y', $date)];<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$date = strtotime('+1 month', $date)
-;&nbsp;&nbsp;&nbsp;&nbsp;}<br>
+;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;}<br>
 &nbsp;&nbsp;&nbsp;&nbsp;return $months<br>
 &nbsp;&nbsp;&nbsp;&nbsp;}<br>
 <br>
