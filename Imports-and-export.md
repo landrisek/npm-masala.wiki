@@ -27,9 +27,11 @@ final class MyService implements Masala\IImport {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;file_put_contents($this->path . $response['_name'],<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;base64_decode(preg_replace('#^data:image/\w+;base64,#i', '', $response['_file'])));<br>
 &nbsp;&nbsp;&nbsp;&nbsp;}<br>
+}<br>
 ### Csv<br>
 final class MyService implements Masala\IImport {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;public function save(array $response): void {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;file_put_contents($this->path . $response['_name'],<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$response['_file']);<br>
 &nbsp;&nbsp;&nbsp;&nbsp;}<br>
+}<br>
