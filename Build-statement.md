@@ -29,6 +29,8 @@ if(1 == $row['submit']) {<br>
 } else if(0 == $row['submit']) {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;$row['submit'] = ['Attributes' => ['value' => 0, 'type' => 'checkbox'],'Tag' => 'input'];<br>
 }<br>
+**Datetime:**<br>
+$row['date'] = ['Attributes' => ['className' => 'form-control', 'format' => 'd.m.Y', 'type' => 'text', 'value' => $row['date']], 'Method' => 'addDateRow'];
 **Mock filter by NULL in select statement**<br>
 In case you need independent filter process in Masala\IFetch:<br>
 $this->grid->table('table')
