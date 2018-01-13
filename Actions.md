@@ -22,5 +22,13 @@ or:<br>
 $this->grid->edit(true);<br>
 ### Enable default delete action method in controller<br>
 $this->grid->remove(new Masala\IRemove);<br>
+### Enable default image delete action method in controller<br>
+After adding [addGallery statement](https://github.com/landrisek/Masala/blob/master/react/Form.jsx) in ReactForm  and adding $this->grid->edit(new Masala\IEdit); you can implement:<br>
+public function delete(array $image, array $row): array {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;unlink($this->images . '/' . $image['keyOfYourGalleryComponent'] . '/' . $image['photo'] . self::SUFFIX);<br>
+&nbsp;&nbsp;&nbsp;&nbsp;$this->imagesRepository->delete($row['id']['Attributes']['value']);<br>
+&nbsp;&nbsp;&nbsp;&nbsp;return $row;<br>
+}<br>
+$this->grid->remove(new Masala\IRemove);<br>
 ### Enable default insert action method in controller<br>
 $this->grid->insert(new Masala\IAdd);<br>
