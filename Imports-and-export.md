@@ -24,9 +24,9 @@ public **actionDefault**($value) {<br>
 ### Files (images, csv)<br>
 final class MyService implements Masala\IImport {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;public function save(array $response): void {<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$response['row'][$response['key'] . '_gallery']['Attributes']['data']['_' . $size] = self::ASSETS . $response['file'];
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$this->imagesRepository->addImage($response['primary']['Attributes']['value']);
-&nbsp;&nbsp;&nbsp;&nbsp;return $response;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$response['row'][$response['key'] . '_gallery']['Attributes']['data']['_' . $size] = self::ASSETS . $response['file'];<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$this->imagesRepository->addImage($response['primary']['Attributes']['value']);<br>
+&nbsp;&nbsp;&nbsp;&nbsp;return $response;<br>
 }<br>
 <br>
 &nbsp;&nbsp;&nbsp;&nbsp;public function getFolder(): string {<br>
