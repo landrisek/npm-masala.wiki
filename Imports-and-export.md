@@ -21,17 +21,15 @@ public **actionDefault**($value) {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;$this->grid->table('table')<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;->import($importService);<br>
 }<br>
-### Images<br>
+### Files (images, csv)<br>
 final class MyService implements Masala\IImport {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;public function save(array $response): void {<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;file_put_contents($this->path . $response['_name'],<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;base64_decode(preg_replace('#^data:image/\w+;base64,#i', '', $response['_file'])));<br>
-&nbsp;&nbsp;&nbsp;&nbsp;}<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$response['row'][$response['key'] . '_gallery']['Attributes']['data']['_' . $size] = self::ASSETS . $response['file'];
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$this->imagesRepository->addImage($response['primary']['Attributes']['value']);
+&nbsp;&nbsp;&nbsp;&nbsp;return $response;
 }<br>
-### Csv<br>
-final class MyService implements Masala\IImport {<br>
-&nbsp;&nbsp;&nbsp;&nbsp;public function save(array $response): void {<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;file_put_contents($this->path . $response['_name'],<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$response['_file']);<br>
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;public function getFolder(): string {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;return $this->assets;<br>
 &nbsp;&nbsp;&nbsp;&nbsp;}<br>
 }<br>
