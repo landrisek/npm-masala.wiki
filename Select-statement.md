@@ -31,4 +31,5 @@ $this->grid->table('table')<br>
 @unrender (select column for filtering and where clause but not render in grid)<br>
 @unexport (exclude from export if enabled with [export method](https://github.com/landrisek/Masala/wiki/Imports-and-export))<br>
 @upload (->addUpload)<br>
+@where{"anotherColumn":"default value"} (trigger additional clause in case of filtering given column)<br>
 @textarea (->addTextArea)<br>
