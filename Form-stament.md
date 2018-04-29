@@ -22,17 +22,17 @@ final class MyForm extends Masala\ReactForm {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br>
 &nbsp;&nbsp;&nbsp;&nbsp;}<br>
 ## Overriding validation and submit methods:<br>
-public function handleValidate(): void {<br>
-&nbsp;&nbsp;&nbsp;&nbsp;$values = $this->builder->getPost('row');<br>
-&nbsp;&nbsp;&nbsp;&nbsp;$validators = [];<br>
-&nbsp;&nbsp;&nbsp;&nbsp;if(!is_string($values['myString'])) {<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$validators['myKey'] = self::NOT_STRING;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;public function handleValidate(): void {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$values = $this->builder->getPost('row');<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$validators = [];<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if(!is_string($values['myString'])) {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$validators['myKey'] = self::NOT_STRING;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$this->getPresenter()->sendResponse(\Nette\Applications\Responses\JsonResponse($validators));<br>
 &nbsp;&nbsp;&nbsp;&nbsp;}<br>
-&nbsp;&nbsp;&nbsp;&nbsp;$this->getPresenter()->sendResponse(\Nette\Applications\Responses\JsonResponse($validators));<br>
-}<br>
-public function handleSubmit(): void {<br>
-...(validation logic)...<br>
-}<br>
+&nbsp;&nbsp;&nbsp;&nbsp;public function handleSubmit(): void {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$values = $this->builder->getPost('row')<br>
+&nbsp;&nbsp;&nbsp;&nbsp;}<br>
 
 
 
