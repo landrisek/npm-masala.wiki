@@ -11,12 +11,22 @@ public function __construct(string $assets, Nette\Http\IRequest $request) {<br>
 }<br>
 ## Without your own react component (only php):<br>
 final class MyForm extends Masala\ReactForm {<br>
-public function __construct(string $assets, Nette\Http\IRequest $request) {<br>
-&nbsp;&nbsp;&nbsp;&nbsp;parent::__construct($masalaAssets . '/js/GeneralForm.js', 'generalForm', $request);<br>
-}<br>
+&nbsp;&nbsp;&nbsp;&nbsp;public function __construct(string $assets, \Nette\Http\IRequest $request, \Nette\Localization\ITranslator $translatorRepository) {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;parent::__construct($masalaAssets . '/js/GeneralForm.js', 'generalForm', $request);<br>
+&nbsp;&nbsp;&nbsp;&nbsp;$this->translatorRepository = $translatorRepository;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;}<br>
+&nbsp;&nbsp;&nbsp;&nbsp;public function attached(\Nette\ComponentModel\IComponent $presenter): void {
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;parent::attached($presenter);
+&nbsp;&nbsp;&nbsp;&nbsp;if ($presenter instanceof \Nette\Application\IPresenter) {
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$this->addText('email', ucfirst($this->translationsRepository->translate('email')))->addRule(\Impala\Validators::EMAIL);<br>
+## Overriding validation and submit methods:<br>
 public function handleValidate(): void {<br>
-$values = $this->builder->getPost('row');
-...(validation logic)...<br>
+&nbsp;&nbsp;&nbsp;&nbsp;$values = $this->builder->getPost('row');<br>
+&nbsp;&nbsp;&nbsp;&nbsp;$validators = [];<br>
+&nbsp;&nbsp;&nbsp;&nbsp;if(!is_string($values['myString'])) {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$validators['myKey'] = self::NOT_STRING;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;}<br>
+&nbsp;&nbsp;&nbsp;&nbsp;$this->getPresenter()->sendResponse(\Nette\Applications\Responses\JsonResponse($validators));<br>
 }<br>
 public function handleSubmit(): void {<br>
 ...(validation logic)...<br>
