@@ -19,6 +19,8 @@ final class MyForm extends Masala\ReactForm {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;parent::attached($presenter);
 &nbsp;&nbsp;&nbsp;&nbsp;if ($presenter instanceof \Nette\Application\IPresenter) {
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$this->addText('email', ucfirst($this->translationsRepository->translate('email')))->addRule(\Impala\Validators::EMAIL);<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br>
+&nbsp;&nbsp;&nbsp;&nbsp;}<br>
 ## Overriding validation and submit methods:<br>
 public function handleValidate(): void {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;$values = $this->builder->getPost('row');<br>
