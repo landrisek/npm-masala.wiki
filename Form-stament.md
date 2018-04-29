@@ -12,6 +12,13 @@ public function __construct(string $assets, Nette\Http\IRequest $request) {<br>
 final class MyForm extends Masala\ReactForm {<br>
 public function __construct(string $assets, Nette\Http\IRequest $request) {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;parent::__construct($masalaAssets . '/js/GeneralForm.js', 'generalForm', $request);<br>
-}
+}<br>
+public function handleValidate(): void {<br>
+...(validation logic)...<br>
+}<br>
+public function handleSubmit(): void {<br>
+...(validation logic)...<br>
+}<br>
+
 
 
