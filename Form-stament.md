@@ -31,7 +31,7 @@ final class MyForm extends Masala\ReactForm {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$this->getPresenter()->sendResponse(\Nette\Applications\Responses\JsonResponse($validators));<br>
 &nbsp;&nbsp;&nbsp;&nbsp;}<br>
 &nbsp;&nbsp;&nbsp;&nbsp;public function handleSubmit(): void {<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$values = $this->builder->getPost('row')<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$values = $this->builder->getPost('row');<br>
 &nbsp;&nbsp;&nbsp;&nbsp;}<br>
 
 
