@@ -33,6 +33,6 @@ final class MyForm extends Masala\ReactForm {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;public function handleSubmit(): void {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$values = $this->builder->getPost('row');<br>
 &nbsp;&nbsp;&nbsp;&nbsp;}<br>
-
-
+## Google map:<br>
+$this->addGoogleMap('gps', 'Gps', ['data' => ['Latitude' => $row['latitude'], 'Longitude' => $row['longitude'], 'Zoom' => 11]]);<br>
 
