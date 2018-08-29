@@ -9,7 +9,7 @@ public function __construct(Nette\Application\LinkGenerator $linkGenerator, Nett
 }<br>
 public function build(array $row): array {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;$row['_actions'] = ['variants' => ['Attributes' => ['className' => 'fa-hover fa fa-edit',<br>
-&nbsp;&nbsp;&nbsp;&nbsp;'href' => $this->linkGenerator->link('Default:Default:edit'),<br>
+&nbsp;&nbsp;&nbsp;&nbsp;'href' => $this->linkGenerator->link('Default:Default:edit', [$row['id']]),<br>
 &nbsp;&nbsp;&nbsp;&nbsp;'title' => $this->translatorRepository->translate('edit'),<br>
 &nbsp;&nbsp;&nbsp;&nbsp;'target' => '_blank'],<br>
 &nbsp;&nbsp;&nbsp;&nbsp;'Label' => '',<br>
