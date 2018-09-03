@@ -22,14 +22,14 @@ public **actionDefault**($value) {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;->import($importService);<br>
 }<br>
 ### Files (images, csv)<br>
-final class MyService implements Masala\IImport {<br>
+final class MyImageService implements Masala\IImport {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;public function save(array $response): void {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$response['row'][$response['key'] . '_gallery']['Attributes']['data']['_' . $size] = self::ASSETS . $response['file'];<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$this->imagesRepository->addImage($response['primary']['Attributes']['value']);<br>
-&nbsp;&nbsp;&nbsp;&nbsp;return $response;<br>
+}<br>
+final class MyImageService implements Masala\IImport {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;public function save(array $response): void {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+file_put_contents(self::ASSETS . $response['_name'], $response['_file']);<br>
 }<br>
 <br>
-&nbsp;&nbsp;&nbsp;&nbsp;public function getFolder(): string {<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;return $this->assets;<br>
-&nbsp;&nbsp;&nbsp;&nbsp;}<br>
-}<br>
