@@ -9,8 +9,6 @@ There are kinds of value objects holding your SQL or noSQL queries before fetchi
 &nbsp;&nbsp;&nbsp;&nbsp;public $masalaFactory;<br>
 /** @var \Masala\IMasalaFormFactory @inject * /<br>
 &nbsp;&nbsp;&nbsp;&nbsp;public $masalaFormFactory;<br>
-/** @var IIdentity */<br>
-&nbsp;&nbsp;&nbsp;&nbsp;public $identity;<br>
 ### Presenter startup method<br>
 &nbsp;&nbsp;&nbsp;&nbsp;public function startup(): void {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;parent::startup();<br>
