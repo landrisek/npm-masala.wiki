@@ -9,13 +9,6 @@ There are kinds of value objects holding your SQL or noSQL queries before fetchi
 &nbsp;&nbsp;&nbsp;&nbsp;public $masalaFactory;<br>
 /** @var \Masala\IMasalaFormFactory @inject * /<br>
 &nbsp;&nbsp;&nbsp;&nbsp;public $masalaFormFactory;<br>
-### Presenter startup method<br>
-&nbsp;&nbsp;&nbsp;&nbsp;public function startup(): void {<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;parent::startup();<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if ($this->user->isLoggedIn()) {<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$this->identity = $this->getUser()->getIdentity();<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br>
-&nbsp;&nbsp;&nbsp;&nbsp;}<br>
 ### Presenter action method<br>
 Define your **builder** (value objects) source tables, selection of columns and where clauses in presenter action method by similar way as in Nette Database:<br>
 public **actionDefault**($value) {<br>
