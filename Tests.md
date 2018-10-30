@@ -14,3 +14,9 @@ For testing user setting and correct updates to DB add to your config:<br>
 &nbsp;&nbsp;&nbsp;&nbsp;**masala:**<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;tests:<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;user:[primaryColumn:Value,password:password]<br>
+For test parameters of specific presenter add to your config:<br>
+**parameters:**<br>
+&nbsp;&nbsp;&nbsp;&nbsp;**masala:**<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;tests:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;presenters:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;App\MyNamespace\MyPresenter:[parameter:value,parameter2:value2]<br>
