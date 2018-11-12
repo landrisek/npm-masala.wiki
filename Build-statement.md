@@ -17,7 +17,7 @@ IBuil::build(array $row) {<br>
 }<br>
 **Html in cell:**<br> 
 IBuild::build(array $row) {<br>
-&nbsp;&nbsp;&nbsp;&nbsp;$row['column'] = ['Attributes'=>['href'=>'myUrl/?id='.$row['id']],<br>
+&nbsp;&nbsp;&nbsp;&nbsp;$row['column'] = ['Attributes' => ['href' => 'myUrl/?id=' . $row['id']],<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;'Label' => $row['column'],<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;'Tag' => 'a'];<br>
 &nbsp;&nbsp;&nbsp;&nbsp;}<br>
