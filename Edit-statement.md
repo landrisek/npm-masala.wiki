@@ -1,0 +1,4 @@
+**IBuilder::edit**<br>
+You can enable editing by [boolean value](https://github.com/landrisek/masala/blob/master/services/Builder.php#L322) or by defining your own service implements Masala\IEdit interface.<br> 
+$this->edit = new IEdit();<br>
+$this->grid->edit($this->edit)<br>
