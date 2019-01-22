@@ -1,4 +1,4 @@
-### Controller render method<br>
+### Controller<br>
 &nbsp;&nbsp;&nbsp;&nbsp;/** @var IMyComponentFactory @inject */<br>
 &nbsp;&nbsp;&nbsp;&nbsp;public $myComponentFactory;<br>
 &nbsp;&nbsp;&nbsp;&nbsp;public function renderDefault(): void {<br>
