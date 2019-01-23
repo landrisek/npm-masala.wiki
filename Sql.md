@@ -12,7 +12,7 @@ final class MyComponent extends Masala\SqlBuilder {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;->where('column <=', 'value') // **is lower or equal** statement<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;->where('column', $myValue, !empty($this->myValue)) // optional **boolean** condition<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;->where('column', $myValue, function($myvalue): bool { return is_numeric($myValue) }) // optional **callback**<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;->limit($myPagination) // define **pagination**<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;->limit($myPagination) // **pagination**<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;->props(); // return props of myComponent for your controller<br>
 &nbsp;&nbsp;&nbsp;&nbsp;}<br>
 }<br>
