@@ -9,3 +9,4 @@ final class MyComponent extends Masala\SqlBuilder {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;->limit($myPagination)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;->props();<br>
 &nbsp;&nbsp;&nbsp;&nbsp;}<br>
+}<br>
