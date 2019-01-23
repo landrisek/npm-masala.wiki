@@ -1,4 +1,4 @@
-**Add lengthy process**<br>
+**Lengthy process**<br>
 $process = new MyGraph implements Masala\IProcess;<br>
 $this->builder->process($process);<br>
 IProcess interface has 3 base method: prepare, run and done.<br>
