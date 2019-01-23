@@ -1,5 +1,7 @@
 ### MyComponent setup method<br>
-final class MyComponent extends Masala\SqlBuilder {<br>
+final class MyComponent extends Masala\SqlBuilder implements IMyComponentFactory {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;/** @var string */<br>
+&nbsp;&nbsp;&nbsp;&nbsp;protected const DATE = 'Y-m-d H:i:s';//**[format date](http://php.net/manual/en/function.date.php)**<br>
 &nbsp;&nbsp;&nbsp;&nbsp;public function setup(): array {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;...<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;return $this->table('myTable') // source **table**<br>
