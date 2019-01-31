@@ -7,5 +7,6 @@
 {this.Phone(this.props.data.phone.isPhone, this.state.phone)}<br>
 {this.Required(this.props.data.myText.required, this.state.myText)}<br>
 {this.Sort(this.props.data.mySort, this.state._order.mySort)} // sorting component<br>
+{this.Submit(this.props.data.submit)}<br>
 {this.Text(this.props.data.myText, this.state.myText)}<br>
 {this.Warning(this.state.warning)}<br>
