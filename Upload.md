@@ -1,4 +1,4 @@
-### Upload in php IControl[link]<br>
+### Php ([IBuilderFactory](https://github.com/landrisek/masala/blob/master/interfaces/IBuilderFactory.php))<br>
 public function props(): array {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;$props['myUpload'] = ['label' => $this->translatorRepository->translate('myUpload'),<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;'linḱ' => $this->link('upload')];<br>
@@ -13,10 +13,7 @@ public function handleUpload(): void {<br>
 }<br>
 <br>
 public function handleState(): void {<br>
-&nbsp;&nbsp;&nbsp;&nbsp;if(empty($state = json_decode(file_get_contents('php://input'), true))) {<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$state['myUpload'] = ['label' => $this->translatorRepository->translate('myUpload'),<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;'linḱ' => $this->link('upload')];<br>
-&nbsp;&nbsp;&nbsp;&nbsp;} else {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;if(!empty($state = json_decode(file_get_contents('php://input'), true))) {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$image = new \Imagick($this->tempDir . '/temporary');<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$image->setImageFormat('jpg');<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;header('Content-Type: image/jpg');<br>
@@ -26,5 +23,5 @@ public function handleState(): void {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$this->presenter->sendResponse(new \Nette\Application\Responses\JsonResponse([]));<br>
 &nbsp;&nbsp;&nbsp;&nbsp;}<br>
 }<br>
-### Upload in javascript<br>
+### Javascript<br>
 {this.Upload(this.props.data.photo, this.state.photo)}<br>
