@@ -2,6 +2,7 @@
 {this.Autocomplete(this.props.data.myAutocomplete, this.state.myAutocomplete)}<br>
 {this.Checkbox(this.props.data.myCheckbox, this.state.myCheckbox)}<br>
 {this.Editor(this.props.data.myText, this.state.myText)} // wysiwyg editor<br>
+{this.Difference(this.state.originText, this.state.myText)} // difference between two texts<br>
 {this.Message(this.props.data.message, this.state.message)}<br>
 {this.Phone(this.props.data.phone.isPhone, this.state.phone)}<br>
 {this.Required(this.props.data.myText.required, this.state.myText)}<br>
