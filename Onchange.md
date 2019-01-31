@@ -11,7 +11,7 @@ export default class MyComponent extends Control {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;}<br>
 &nbsp;&nbsp;&nbsp;&nbsp;/** modify state on change of wysiwyg editor **/<br>
 &nbsp;&nbsp;&nbsp;&nbsp;onEdit(state) {<br>
-&nbsp;&nbsp;&nbsp;&nbsp&nbsp;&nbsp;&nbsp;&nbsp;return {myId:{myOtherId:state}}<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;return {myId:{myOtherId:state}}<br>
 &nbsp;&nbsp;&nbsp;&nbsp;}<br>
 &nbsp;&nbsp;&nbsp;&nbsp;/** modify state on fetch handler with initialization state on componentDidMount **/<br>
 &nbsp;&nbsp;&nbsp;&nbsp;onFetch() {<br>
