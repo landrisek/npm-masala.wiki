@@ -3,7 +3,7 @@ import React, {Component} from 'react'<br>
 <br>
 export default class MyComponent extends Control {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;constructor(props){<br>
-&nbsp;&nbsp;&nbsp;&nbsp&nbsp;&nbsp;&nbsp;&nbsp;super(props)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;super(props)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;}<br>
 &nbsp;&nbsp;&nbsp;&nbsp;/** modify state on change of checkbox **/<br>
 &nbsp;&nbsp;&nbsp;&nbsp;onCheck(state) {<br>
