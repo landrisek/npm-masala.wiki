@@ -15,5 +15,5 @@ export default class MyComponent extends Control {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;}<br>
 &nbsp;&nbsp;&nbsp;&nbsp;/** modify state on fetch handler with initialization state on componentDidMount **/<br>
 &nbsp;&nbsp;&nbsp;&nbsp;onFetch() {<br>
-&nbsp;&nbsp;&nbsp;&nbsp&nbsp;&nbsp;&nbsp;&nbsp;this.setState({myId:myValue})<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;this.setState({myId:myValue})<br>
 &nbsp;&nbsp;&nbsp;&nbsp;}<br>
