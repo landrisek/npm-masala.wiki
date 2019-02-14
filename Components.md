@@ -7,6 +7,7 @@
 {this.Difference(this.state.originText, this.state.myText)} // difference between two texts<br>
 {this.Message(this.props.data.message, this.state.message)}<br>
 {this.Phone(this.props.data.phone.isPhone, this.state.phone)}<br>
+{this.ProgressBar(this.props.data.export, this.state.export)}<br> // lengthy process
 {this.Required(this.props.data.myText.required, this.state.myText)}<br>
 {this.Sort(this.props.data.mySort, this.state._order.mySort)} // sorting component<br>
 {this.Submit(this.props.data.submit)}<br>
