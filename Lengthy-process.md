@@ -14,5 +14,6 @@ final class MyComponent extends \Masala\IBuilderFactory implements IMyComponentF
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$this->props('export', ['label' => 'myLabel', 'link' => $this->link('export')]);<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;return $this->props;<br>
 &nbsp;&nbsp;&nbsp;&nbsp;}<br>
+}<br>
 ## Export in javascript<br>
 {this.ProgressBar(this.props.data.export, this.state.export)}<br>
