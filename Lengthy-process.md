@@ -1,4 +1,4 @@
-## Your own export<br>
+## Export in PHP<br>
 final class MyComponent extends \Masala\IBuilderFactory implements IMyComponentFactory {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;public function handleExport(): void {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$this->state();<br>
@@ -14,3 +14,5 @@ final class MyComponent extends \Masala\IBuilderFactory implements IMyComponentF
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$this->props('export', ['label' => 'myLabel', 'link' => $this->link('export')]);<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;return $this->props;<br>
 &nbsp;&nbsp;&nbsp;&nbsp;}<br>
+## Export in javascript<br>
+{this.ProgressBar(this.props.data.export, this.state.export)}<br>
