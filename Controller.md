@@ -9,7 +9,7 @@ See [example](https://github.com/landrisek/masala/blob/master/examples/MyPresent
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;'myProp' => 'myValue']);<br>
 &nbsp;&nbsp;&nbsp;&nbsp;}<br>
 ### Javascript<br>
-See [example of controller](https://github.com/landrisek/masala/blob/master/examples/MyPresenter.jsx) any component[example of component](https://github.com/landrisek/masala/blob/master/examples/MyComponent.jsx)
+See [example of controller](https://github.com/landrisek/masala/blob/master/examples/MyPresenter.jsx) and  component[example of component](https://github.com/landrisek/masala/blob/master/examples/MyComponent.jsx)<br>
 import Presenter from '../node_modules/masala/controllers/Presenter.jsx'<br>
 import React from 'react'<br>
 import ReactDOM from 'react-dom'<br>
