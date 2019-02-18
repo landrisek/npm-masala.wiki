@@ -1,3 +1,5 @@
+### PHP Component<br>
+See [example](https://github.com/landrisek/masala/blob/master/examples/MyComponent.php)
 ### Javascript<br>
 {this.Autocomplete(this.props.data.myAutocomplete, this.state.myAutocomplete)}<br>
 {this.Checkbox(this.props.data.myCheckbox, this.state.myCheckbox)}<br>
