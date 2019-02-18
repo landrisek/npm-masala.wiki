@@ -1,5 +1,5 @@
 ### PHP Controller<br>
-See [example](https://github.com/landrisek/masala/blob/master/examples/MyPresenter.php)
+See [example](https://github.com/landrisek/masala/blob/master/examples/MyPresenter.php)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;public function injectMyComponent(IMyComponentFactory $myComponentFactory): void {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$this->addComponent($myComponentFactory->create()->setup(), 'myComponent');<br>
 &nbsp;&nbsp;&nbsp;&nbsp;}<br>
