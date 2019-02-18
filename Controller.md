@@ -14,29 +14,23 @@ import ReactDOM from 'react-dom'<br>
 import MyComponent from './MyComponent.jsx'<br>
 
 export default class MyPresenter extends Presenter {<br>
-    constructor(props) {<br>
-        super(props)<br>
-        this.state = {menu1:false,menu2:false}<br>
-        this.state[window.location.hash.replace(/#/, '')] = true<br>
-    }<br>
-    header() {<br>
-        if(this.props.data.permission) {<br>
-            return <div className={'navbar navbar-default'}><br>
-                <div className={'container'}><br>
-                    <div className={'navbar-collapse collapse'}><br>
-                        <ul className={'nav navbar-nav'}><br>
-                            <li className={this.state.suppliers ? 'active' : ''}><br>
-                                <a id={'menu1'} onClick={this.show.bind(this)}>{this.props.data.menu1}</a>
-                            </li>
-                            <li className={this.state.menu2 ? 'active' : ''}>
-                                <a id={'menu2'} onClick={this.show.bind(this)}>{this.props.data.menu2}</a>
-                            </li>
-                        </ul><br>
-                    </div><br>
-                </div><br>
-            </div><br>
-        }<br>
-    }<br>
+&nbsp;&nbsp;&nbsp;&nbsp;constructor(props) {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;super(props)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;this.state = {menu1:false,menu2:false}<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;this.state[window.location.hash.replace(/#/, '')] = true<br>
+&nbsp;&nbsp;&nbsp;&nbsp;}<br>
+&nbsp;&nbsp;&nbsp;&nbsp;header() {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;return <div className={'navbar navbar-default'}><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<div className={'container'}><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<div className={'navbar-collapse collapse'}><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<ul className={'nav navbar-nav'}><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<li className={this.state.suppliers ? 'active' : ''}><a id={'menu1'} onClick={this.show.bind(this)}>{this.props.data.menu1}</a></li>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<li className={this.state.menu2 ? 'active' : ''}><a id={'menu2'} onClick={this.show.bind(this)}>{this.props.data.menu2}</a></li><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</ul><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br>
     render() {<br>
         return (<div><br>
             {this.header()}<br>
