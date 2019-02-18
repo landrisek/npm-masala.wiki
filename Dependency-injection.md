@@ -27,8 +27,8 @@ export default class MyPresenter extends Presenter {<br>
                         <ul className={'nav navbar-nav'}><br>
                             <li className={this.state.suppliers ? 'active' : ''}><br>
                                 <a id={'menu1'} onClick={this.show.bind(this)}>{this.props.data.menu1}</a>
-                            </li><br>
-                            <li className={this.state.menu2 ? 'active' : ''}><br>
+                            </li>
+                            <li className={this.state.menu2 ? 'active' : ''}>
                                 <a id={'menu2'} onClick={this.show.bind(this)}>{this.props.data.menu2}</a>
                             </li><br>
                         </ul><br>
