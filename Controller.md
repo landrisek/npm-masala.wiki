@@ -1,4 +1,5 @@
 ### PHP Controller<br>
+See [example](https://github.com/landrisek/masala/blob/master/examples/MyPresenter.php)
 &nbsp;&nbsp;&nbsp;&nbsp;public function injectMyComponent(IMyComponentFactory $myComponentFactory): void {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$this->addComponent($myComponentFactory->create()->setup(), 'myComponent');<br>
 &nbsp;&nbsp;&nbsp;&nbsp;}<br>
@@ -8,6 +9,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;'myProp' => 'myValue']);<br>
 &nbsp;&nbsp;&nbsp;&nbsp;}<br>
 ### Javascript<br>
+See [example of controller](https://github.com/landrisek/masala/blob/master/examples/MyPresenter.jsx) any component[example of component](https://github.com/landrisek/masala/blob/master/examples/MyComponent.jsx)
 import Presenter from '../node_modules/masala/controllers/Presenter.jsx'<br>
 import React from 'react'<br>
 import ReactDOM from 'react-dom'<br>
