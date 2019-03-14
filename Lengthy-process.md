@@ -20,10 +20,10 @@ final class MyComponent extends \Masala\IBuilderFactory implements IMyComponentF
 &nbsp;&nbsp;&nbsp;&nbsp;}<br>
 &nbsp;&nbsp;&nbsp;&nbsp;public function props(): array {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;parent::props();<br>
-$this->prop('download', ['label' => $this->translatorRepository->translate('For download export of translation click here.')])<br>
+$this->prop('download', ['label' => 'myLabel'])<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;->prop('export', ['label' => 'myLabel','link' => $this->link('export'),<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;->prop('import', ['label' => 'myLabel','link' => $this->link('import'),<br>
-->prop('upload', ['label' => $this->translatorRepository->translate('Drop your file for import here or double click to select file on disk.')])
+->prop('upload', ['label' => 'myLabel')])
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;return $this->props;<br>
 &nbsp;&nbsp;&nbsp;&nbsp;}<br>
 }<br>
