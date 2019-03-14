@@ -1,4 +1,4 @@
-## Export in PHP<br>
+## Export, import and download in PHP<br>
 final class MyComponent extends \Masala\IBuilderFactory implements IMyComponentFactory {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;public function handleExport(): void {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$this->state();<br>
@@ -31,7 +31,7 @@ final class MyComponent extends \Masala\IBuilderFactory implements IMyComponentF
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;return $this->props;<br>
 &nbsp;&nbsp;&nbsp;&nbsp;}<br>
 }<br>
-## Export in javascript<br>
+## Export, import and download in javascript<br>
 {this.Upload(this.props.data.upload, this.state.upload)}<br>
 {this.ProgressBar(this.props.data.export, this.state.export)}<br>
 {this.ProgressBarButton(this.props.data.export)}<br>
