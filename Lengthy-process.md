@@ -18,12 +18,16 @@ final class MyComponent extends \Masala\IBuilderFactory implements IMyComponentF
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$this->state->_paginator->current++;<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$this->presenter->sendResponse(new JsonResponse($this->state));<br>
 &nbsp;&nbsp;&nbsp;&nbsp;}<br>
+&nbsp;&nbsp;&nbsp;&nbsp;public function handleUpload(): void {
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;file_put_contents($this->folder . $this->user->getId() . '_import_' . strtotime('now') . self::SUFFIX, file_get_contents('php://input'));
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$this->presenter->sendResponse(new JsonResponse([]));
+&nbsp;&nbsp;&nbsp;&nbsp;}
 &nbsp;&nbsp;&nbsp;&nbsp;public function props(): array {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;parent::props();<br>
-$this->prop('download', ['label' => 'myLabel'])<br>
+&nbsp;&nbsp;&nbsp;&nbsp;$this->prop('download', ['label' => 'myLabel'])<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;->prop('export', ['label' => 'myLabel','link' => $this->link('export'),<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;->prop('import', ['label' => 'myLabel','link' => $this->link('import'),<br>
-->prop('upload', ['label' => 'myLabel')])
+->prop('upload', ['label' => 'myLabel', 'link' => $this->link('upload')])
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;return $this->props;<br>
 &nbsp;&nbsp;&nbsp;&nbsp;}<br>
 }<br>
