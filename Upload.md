@@ -9,7 +9,7 @@ public function handleUpload(): void {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;file_put_contents($this->tempDir . '/temporary'<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;base64_decode(preg_replace('#^data:image/\w+;base64,#i', '',<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;file_get_contents('php://input'))));<br>
-&nbsp;&nbsp;&nbsp;&nbsp;$this->presenter->sendResponse(new \Nette\Application\Responses\JsonResponse(['message' => '']));<br>
+&nbsp;&nbsp;&nbsp;&nbsp;$this->presenter->sendResponse(new \Nette\Application\Responses\JsonResponse([]));<br>
 }<br>
 <br>
 public function handleState(): void {<br>
