@@ -27,7 +27,7 @@ final class MyComponent extends \Masala\IBuilderFactory implements IMyComponentF
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$this->prop('download', ['label' => 'myLabel'])<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;->prop('export', ['label' => 'myLabel','link' => $this->link('export'),<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;->prop('import', ['label' => 'myLabel','link' => $this->link('import'),<br>
-->prop('upload', ['label' => 'myLabel', 'link' => $this->link('upload')])
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;->prop('upload', ['label' => 'myLabel', 'link' => $this->link('upload')])<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;return $this->props;<br>
 &nbsp;&nbsp;&nbsp;&nbsp;}<br>
 }<br>
