@@ -9,9 +9,9 @@ See [example](https://github.com/landrisek/masala/blob/master/examples/MyCompone
 {this.Difference(this.state.originText, this.state.myText)} // difference between two texts<br>
 {this.Message(this.props.data.message, this.state.message)}<br>
 {this.Phone(this.props.data.phone.isPhone, this.state.phone)}<br>
-{this.ProgressBar(this.props.data.export, this.state.export)}<br> // lengthy process
-{this.Required(this.props.data.myText.required, this.state.myText)}<br>
+{this.ProgressBar(this.props.data.export, this.state.export)}<br> // lengthy process<br>
 {this.Sort(this.props.data.mySort, this.state._order.mySort)} // sorting component<br>
 {this.Submit(this.props.data.submit)}<br>
+{this.Upload(this.props.data.upload, this.state.upload)}<br>
 {this.Text(this.props.data.myText, this.state.myText)}<br>
 {this.Warning(this.state.warning)}<br>
