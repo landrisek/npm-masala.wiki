@@ -23,7 +23,7 @@ export default class MyComponent extends Control {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;// modify state on change of text input<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;return {myId:{myOtherId:{props.id:state}}}<br>
 &nbsp;&nbsp;&nbsp;&nbsp;}<br>
-&nbsp;&nbsp;&nbsp;&nbsp;onChangeSelectBox(props, state) {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;OnChangeSelectBox(props, state) {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;// modify state on change of select box<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;return {myId:{myOtherId:{props.id:state}}}<br>
 &nbsp;&nbsp;&nbsp;&nbsp;}<br>
