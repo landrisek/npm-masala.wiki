@@ -13,7 +13,14 @@ final class SuppliersGrid extends SqlBuilder implements ISuppliersGridFactory {<
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$row = $this->state->rows[$this->state->edit];<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$this->myRepository->updateRow($row->id, $myData);<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$this->state->success = true;<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$this->presenter->sendResponse(new JsonResponse($this->state));<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$this->presenter->sendResponse(new Nette\Application\Responses\JsonResponse($this->state));<br>
 &nbsp;&nbsp;&nbsp;&nbsp;}<br>
 # Overload props method in php<br>
+&nbsp;&nbsp;&nbsp;&nbsp;public function props(): array {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$props = parent::props();<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$props['edit'] = ['label' => $this->translatorRepository->translate('save changes'), 'link' => $this->link('edit')];<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$props['remove'] = ['link' => $this->link('remove')];<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$props['new'] = ['label' => $this->translatorRepository->translate('save changes'), 'link' => $this->link('new')];<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;return $props;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;}<br>
 # Create button component in javascript (react)<br>
