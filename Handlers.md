@@ -13,7 +13,8 @@ final class SuppliersGrid extends SqlBuilder implements ISuppliersGridFactory {<
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$row = $this->state->rows[$this->state->edit];<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$this->myRepository->updateRow($row->id, $myData);<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$this->state->success = true;<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$this->presenter->sendResponse(new Nette\Application\Responses\JsonResponse($this->state));<br>
+&nbsp;&nbsp;&nbsp;&nbsp;}<br>
+&nbsp;&nbsp;&nbsp;&nbsp;$this->presenter->sendResponse(new Nette\Application\Responses\JsonResponse($this->state));<br>
 &nbsp;&nbsp;&nbsp;&nbsp;}<br>
 # Create your new handler in php<br>
 &nbsp;&nbsp;&nbsp;&nbsp;public function handleNew(): void {<br>
