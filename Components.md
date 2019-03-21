@@ -7,6 +7,7 @@ See [example](https://github.com/landrisek/masala/blob/master/examples/MyCompone
 {this.DateTimeFrom(this.props.data.myDate, this.state._where.myDate)} // filter from datetime<br>
 {this.DateTimeTo(this.props.data.myDate, this.state._where.myDate)} // filter to datetime<br>
 {this.Difference(this.state.originText, this.state.myText)} // difference between two texts<br>
+{this.Icon(this.props.data.myIcon, this.state.myIcon}<br>
 {this.Message(this.props.data.message, this.state.message)}<br>
 {this.Phone(this.props.data.phone.isPhone, this.state.phone)}<br>
 {this.ProgressBar(this.props.data.export, this.state.export)}<br> // lengthy process<br>
