@@ -38,6 +38,5 @@ final class MyComponent extends \Masala\IBuilderFactory implements IMyComponentF
 ## Export, import and download in javascript<br>
 {this.Upload(this.props.data.upload, this.state.upload)}<br>
 {this.ProgressBar(this.props.data.export, this.state.export)}<br>
-{this.ProgressBarButton(this.props.data.export)}<br>
-{this.ProgressBarButton(this.props.data.import)}<br>
+{this.ProgressButton(this.props.data.export)}<br>
 {this.Download(this.props.data.download, this.state.download)}<br/>
