@@ -40,3 +40,11 @@ final class MyComponent extends \Masala\IBuilderFactory implements IMyComponentF
 {this.ProgressBar(this.props.data.export, this.state.export)}<br>
 {this.ProgressButton(this.props.data.export)}<br>
 {this.Download(this.props.data.download, this.state.download)}<br/>
+## Procces by row in javascript<br>
+import Control from './node_modules/masala/components/Control.jsx'<br>
+export default class MyComponent extends Control {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;constructor(props){<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;super(props)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;this.state.row = 0<br>
+&nbsp;&nbsp;&nbsp;&nbsp;}<br>
+## Procces by row in PHP<br>
