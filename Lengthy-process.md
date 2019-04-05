@@ -1,4 +1,4 @@
-## Export, import and download in PHP<br>
+## Export, import, process and upload in PHP<br>
 final class MyComponent extends \Masala\IBuilderFactory implements IMyComponentFactory {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;public function handleExport(): void {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$this->state();<br>
@@ -27,6 +27,12 @@ final class MyComponent extends \Masala\IBuilderFactory implements IMyComponentF
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;file_put_contents('path/to/file', file_get_contents('php://input'));<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$this->presenter->sendResponse(new \Nette\Application\Responses\JsonResponse(($this->state));<br>
 &nbsp;&nbsp;&nbsp;&nbsp;}<br>
+&nbsp;&nbsp;&nbsp;&nbsp;public function handleProcess(): void {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$this->state();<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;...process logic...<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$this->state->_paginator->current++;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$this->presenter->sendResponse(new \Nette\Application\Responses\JsonResponse(($this->state));<br>
+&nbsp;&nbsp;&nbsp;&nbsp;}<br>
 &nbsp;&nbsp;&nbsp;&nbsp;public function props(): array {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;parent::props();<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$this->prop('download', ['label' => 'myLabel'])<br>
@@ -36,16 +42,8 @@ final class MyComponent extends \Masala\IBuilderFactory implements IMyComponentF
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;return $this->props;<br>
 &nbsp;&nbsp;&nbsp;&nbsp;}<br>
 }<br>
-## Export, import and download in javascript<br>
+## Javascript<br>
 {this.Upload(this.props.data.upload, this.state.upload)}<br>
 {this.ProgressBar(this.props.data.export, this.state.export)}<br>
 {this.Button(this.props.data.export)}<br>
 {this.Download(this.props.data.download, this.state.download)}<br/>
-## Procces by row in javascript<br>
-import Control from './node_modules/masala/components/Control.jsx'<br>
-export default class MyComponent extends Control {<br>
-&nbsp;&nbsp;&nbsp;&nbsp;constructor(props){<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;super(props)<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;this.state.row = 0<br>
-&nbsp;&nbsp;&nbsp;&nbsp;}<br>
-## Procces by row in PHP<br>
