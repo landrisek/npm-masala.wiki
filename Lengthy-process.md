@@ -39,7 +39,7 @@ final class MyComponent extends \Masala\IBuilderFactory implements IMyComponentF
 ## Export, import and download in javascript<br>
 {this.Upload(this.props.data.upload, this.state.upload)}<br>
 {this.ProgressBar(this.props.data.export, this.state.export)}<br>
-{this.ProgressButton(this.props.data.export)}<br>
+{this.Button(this.props.data.export)}<br>
 {this.Download(this.props.data.download, this.state.download)}<br/>
 ## Procces by row in javascript<br>
 import Control from './node_modules/masala/components/Control.jsx'<br>
