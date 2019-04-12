@@ -1,5 +1,9 @@
 ## Export, import, process and upload in PHP<br>
 final class MyComponent extends \Masala\IBuilderFactory implements IMyComponentFactory {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;public function __construct(string $wwwDir, string $folder)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$this->folder = $wwwDir . $folder;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$this->path = $folder;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;}<br>
 &nbsp;&nbsp;&nbsp;&nbsp;public function handleProcess(): void {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$this->state();<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if(1 == $this->state->_paginator->current) {<br>
