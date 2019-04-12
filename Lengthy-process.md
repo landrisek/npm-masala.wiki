@@ -41,6 +41,10 @@ final class MyComponent extends \Masala\IBuilderFactory implements IMyComponentF
 &nbsp;&nbsp;&nbsp;&nbsp;protected function file(): string {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;return 'MyFile';<br>
 &nbsp;&nbsp;&nbsp;&nbsp;}<br>
+&nbsp;&nbsp;&nbsp;&nbsp;protected function row(stdClass $row): array {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;...row logic for export...<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;return [$this->translatorRepository->translate('myHeader') => $row->myColumn];<br>
+&nbsp;&nbsp;&nbsp;&nbsp;}<br>
 }<br>
 ## Javascript<br>
 {this.Upload(this.props.data.upload, this.state.upload)}<br>
