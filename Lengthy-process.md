@@ -38,6 +38,9 @@ final class MyComponent extends \Masala\IBuilderFactory implements IMyComponentF
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;->prop('upload', ['label' => 'myLabel', 'link' => $this->link('upload')])<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;return $this->props;<br>
 &nbsp;&nbsp;&nbsp;&nbsp;}<br>
+&nbsp;&nbsp;&nbsp;&nbsp;protected function file(): string {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;return 'MyFile';<br>
+&nbsp;&nbsp;&nbsp;&nbsp;}<br>
 }<br>
 ## Javascript<br>
 {this.Upload(this.props.data.upload, this.state.upload)}<br>
