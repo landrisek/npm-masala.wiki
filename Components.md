@@ -23,4 +23,5 @@ See [example](https://github.com/landrisek/masala/blob/master/examples/MyCompone
 render() {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;if(undefined == this.props.if || this.props.if) {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;return <div>...my html...</div><br>
-&nbsp;&nbsp;&nbsp;&nbsp;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;}<br>
+}<br>
