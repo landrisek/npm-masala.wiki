@@ -19,3 +19,4 @@ See [example](https://github.com/landrisek/masala/blob/master/examples/MyCompone
 {this.Warning(this.state.warning)}<br>
 ### Default values in javascript<br>
 `<` My Component data={JSON.parse(myProps)} _where={{myColumn:myValue}}`/>`<br> // where statement
+`<` My Component data={JSON.parse(myProps)} if={myClause}`/>`<br> // if statement
