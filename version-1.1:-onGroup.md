@@ -1,1 +1,0 @@
-$this->grid->group(['column1Alias','column2Alias']);<br>
