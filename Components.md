@@ -9,7 +9,8 @@ See [example](https://github.com/landrisek/masala/blob/master/examples/MyCompone
 {this.Difference(this.state.originText, this.state.myText)} // difference between two texts<br>
 {this.Icon(this.props.data.myIcon, this.state.myIcon}<br>
 {this.Label(this.props.data.myLabel)}<br>
-{this.Message(this.props.data.message, this.state.message)}<br>
+{this.Number(this.props.data.myNumber, this.state.myNumber)}<br>
+{this.Message(this.props.data.myMessage, this.state.myMessage)}<br>
 {this.MultiSelectFilter(this.props.data.myColumn, this.state._where.myColumn)}<br>
 {this.Phone(this.props.data.phone.isPhone, this.state.phone)}<br>
 {this.ProgressBar(this.props.data.export, this.state.export)}<br> // lengthy process<br>
