@@ -3,11 +3,13 @@ See [example](https://github.com/landrisek/masala/blob/master/examples/MyCompone
 ### Javascript<br>
 {this.Autocomplete(this.props.data.myAutocomplete, this.state.myAutocomplete)}<br>
 {this.Checkbox(this.props.data.myCheckbox, this.state.myCheckbox)}<br>
+{this.Crop(this.props.data.myCrop, this.state.myCrop}<br>
 {this.Editor(this.props.data.myText, this.state.myText)} // wysiwyg editor<br>
 {this.DateTimeFrom(this.props.data.myDate, this.state._where.myDate)} // filter from datetime<br>
 {this.DateTimeTo(this.props.data.myDate, this.state._where.myDate)} // filter to datetime<br>
 {this.Difference(this.state.originText, this.state.myText)} // difference between two texts<br>
 {this.Icon(this.props.data.myIcon, this.state.myIcon}<br>
+{this.Image(this.props.data.myImage, this.state.myImage}<br>
 {this.Label(this.props.data.myLabel)}<br>
 {this.Number(this.props.data.myNumber, this.state.myNumber)}<br>
 {this.Message(this.props.data.myMessage, this.state.myMessage)}<br>
