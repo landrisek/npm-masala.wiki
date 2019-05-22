@@ -16,6 +16,7 @@ See [example](https://github.com/landrisek/masala/blob/master/examples/MyCompone
 {this.MultiSelectFilter(this.props.data.myColumn, this.state._where.myColumn)}<br>
 {this.Phone(this.props.data.phone.isPhone, this.state.phone)}<br>
 {this.ProgressBar(this.props.data.export, this.state.export)}<br> // lengthy process<br>
+{this.RadioList({data:{1:0,2:0,3:0},id:myId}, 1)}<br>
 {this.SelectBox(this.props.data.myKey, this.state.myKey)}<br>
 {this.Sort(this.props.data.mySort, this.state._order.mySort)} // sorting component<br>
 {this.Submit(this.props.data.submit)}<br>
