@@ -1,3 +1,5 @@
+### Golang Component<br>
+See [example](https://github.com/landrisek/masala/blob/master/examples/MyComponent.go)
 ### PHP Component<br>
 See [example](https://github.com/landrisek/masala/blob/master/examples/MyComponent.php)
 ### Javascript<br>
