@@ -10,6 +10,7 @@ See [example](https://github.com/landrisek/masala/blob/master/examples/MyCompone
 {this.DateTimeFrom(this.props.data.myDate, this.state._where.myDate)} // filter from datetime<br>
 {this.DateTimeTo(this.props.data.myDate, this.state._where.myDate)} // filter to datetime<br>
 {this.Difference(this.state.originText, this.state.myText)} // difference between two texts<br>
+{this.Donwload({label:'Click here to download'},'https://myLink')}<br>
 {this.Icon(this.props.data.myIcon, this.state.myIcon}<br>
 {this.Image(this.props.data.myImage, this.state.myImage}<br>
 {this.Label(this.props.data.myLabel)}<br>
