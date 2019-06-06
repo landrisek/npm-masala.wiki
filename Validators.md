@@ -7,6 +7,8 @@ final class MyComponent extends \Masala\SqlBuilder implements IMyComponentFactor
 <br>
 ### Javascript<br>
 Validators and others subcomponents are equal in architecture.<br>
-{this.Required(this.props.data.myColumn, this.state.myColumn)}<br>
-{this.Boolean(this.props.data.myColumn, this.state.myColumn)}<br>
 {this.IsDateTime(this.props.data.myColumn, this.state.myColumn)}<br>
+{this.IsLower(this.props.data.myColumn, this.state.myColumn)}<br>
+{this.IsPhoneNumber(this.props.data.myColumn, this.state.myColumn)}<br>
+{this.IsRequired(this.props.data.myColumn, this.state.myColumn)}<br>
+{this.IsTrue(this.props.data.myColumn, this.state.myColumn)}<br>
