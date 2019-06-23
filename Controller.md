@@ -1,5 +1,7 @@
-### PHP<br>
-See [example](https://github.com/landrisek/masala/blob/master/examples/MyController.php)<br>
+### PHP and SQL<br>
+See [example](https://github.com/landrisek/masala/blob/master/examples/MySqlController.php)<br>
+### Golang and SQL<br>
+See [example](https://github.com/landrisek/masala/blob/master/examples/MyController.go)<br>
 ### Javascript<br>
 See [example](https://github.com/landrisek/masala/blob/master/examples/MyController.jsx)<br>
 ### Template<br>
