@@ -27,6 +27,8 @@ See [example](https://github.com/landrisek/masala/blob/master/examples/MyCompone
 {this.Text(this.props.data.myText, this.state.myText)}<br>
 {this.Toggle({id:'myToggle',on:'Toggle is on',off:'Toggle is off'}, this.state.myToggle)}<br>
 {this.Warning(this.state.warning)}<br>
+Do not forget to use statement this.setState({Wysiwyg:{}}) when you are using more wysiwygs and you are loading completly new sort of data, e.g. row of grid.<br>
+{this.Wysiwyg({id:'myWysiwygId',label:'myLabel'}, this.state.myWysiwyg)}<br>
 ### Default values in javascript<br>
 `<` My Component data={JSON.parse(myProps)} _where={{myColumn:myValue}}`/>`// where statement<br> 
 `<` My Component data={JSON.parse(myProps)} if={myClause}`/>`// if statement<br>
