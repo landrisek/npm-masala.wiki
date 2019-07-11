@@ -1,8 +1,6 @@
-### Golang Component<br>
-See [example](https://github.com/landrisek/masala/blob/master/examples/MyComponent.go)
-### PHP Component<br>
-See [example](https://github.com/landrisek/masala/blob/master/examples/MyComponent.php)
-### Javascript<br>
+### Import
+You need to import and than inject each component you want to use as shown in [example](https://github.com/landrisek/npm-masala/blob/master/examples/MyController.jsx). Do not import and inject components which you are not using to avoid generating oversized components. For development purposes you can extends [FatBoy](https://github.com/landrisek/npm-masala/blob/master/components/FatBoy.jsx) which are importing all available component. First parameter in component should be immutable props, second mutable state. Handlers are inside component and can be [overloaded](https://github.com/landrisek/npm-masala/wiki/Overloading).
+### List of available components <br>
 {this.Autocomplete(this.props.data.myAutocomplete, this.state.myAutocomplete)}<br>
 {this.Checkbox(this.props.data.myCheckbox, this.state.myCheckbox)}<br>
 {this.Crop(this.props.data.myCrop, this.state.myCrop}<br>
@@ -29,7 +27,7 @@ See [example](https://github.com/landrisek/masala/blob/master/examples/MyCompone
 {this.Warning(this.state.warning)}<br>
 Do not forget to use statement this.setState({Wysiwyg:{}}) when you are using more wysiwygs and you are loading completly new sort of data, e.g. row of grid.<br>
 {this.Wysiwyg({id:'myWysiwygId',label:'myLabel'}, this.state.myWysiwyg)}<br>
-### Default values in javascript<br>
+### Default values <br>
 `<` My Component data={JSON.parse(myProps)} _where={{myColumn:myValue}}`/>`// where statement<br> 
 `<` My Component data={JSON.parse(myProps)} if={myClause}`/>`// if statement<br>
 render() {<br>
