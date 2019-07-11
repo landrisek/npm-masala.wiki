@@ -1,6 +1,6 @@
 ### Import
 You need to import and than inject each component you want to use as shown in [example](https://github.com/landrisek/npm-masala/blob/master/examples/MyController.jsx). Do not import and inject components which you are not using to avoid generating oversized components. For development purposes you can extends [FatBoy](https://github.com/landrisek/npm-masala/blob/master/components/FatBoy.jsx) which are importing all available component. First parameter in component should be immutable props, second mutable state. Handlers are inside component and can be [overloaded](https://github.com/landrisek/npm-masala/wiki/Overloading). **Validators are considered for special (but equalt type) of component!**
-### List of available components <br>
+### List of available components (and validators)<br>
 {this.Autocomplete(this.props.data.myAutocomplete, this.state.myAutocomplete)}<br>
 {this.Checkbox(this.props.data.myCheckbox, this.state.myCheckbox)}<br>
 {this.Crop(this.props.data.myCrop, this.state.myCrop}<br>
