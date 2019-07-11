@@ -1,13 +1,7 @@
-## Date time format in php
-final class MyComponent extends \Masala\SqlBuilder implements IMyComponentFactory {<br>
-&nbsp;&nbsp;&nbsp;&nbsp;/** @var string */<br>
-&nbsp;&nbsp;&nbsp;&nbsp;protected const = 'Y-m-d'; // format date for sql query<br>
-}<br>
-## On action listeners in javascript
-import Control from 'node_modules/masala/components/Control.jsx'<br>
+import FatBoy from 'node_modules/npm-masala/components/FatBoy.jsx'<br>
 import React, {Component} from 'react'<br>
 <br>
-export default class MyComponent extends Control {<br>
+export default class MyComponent extends FatBoy {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;constructor(props){<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;super(props)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;}<br>
